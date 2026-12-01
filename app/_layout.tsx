@@ -4,25 +4,15 @@ import * as SplashScreen from "expo-splash-screen";
 import * as Font from "expo-font";
 import { FontAwesome } from "@expo/vector-icons";
 import { Slot } from "expo-router";
-import { StoreProvider, useStores } from "../src/context/StoreContext";
+import { GestureHandlerRootView } from "react-native-gesture-handler";
 import { SafeAreaProvider } from "react-native-safe-area-context";
 import { observer } from "mobx-react-lite";
-import I18n from "i18n-js";
-import en from "../i18n/en";
-import pt from "../i18n/pt-br";
-import es from "../i18n/es";
-import getLanguageController from "../src/UseCases/Config/GetCurrency";
 import Toast from "react-native-toast-message";
+import { initializeI18n } from "src/locales";
+import { StoreProvider, useStores } from "src/context/StoreContext";
 
-// Keep the splash screen visible while we fetch resources
 SplashScreen.preventAutoHideAsync();
-
-I18n.fallbacks = true;
-I18n.translations = { en, pt, es };
-
-const loadedLanguage = getLanguageController.handle();
-I18n.defaultLocale = loadedLanguage;
-I18n.locale = I18n.defaultLocale;
+initializeI18n();
 
 const RootLayoutInner = observer(() => {
   const [appIsReady, setAppIsReady] = useState(false);
@@ -43,7 +33,6 @@ const RootLayoutInner = observer(() => {
           InterThin: require("../assets/fonts/static/Inter-Thin.ttf"),
           ...FontAwesome.font,
         });
-        await new Promise((resolve) => setTimeout(resolve, 2000));
       } catch (e) {
         console.warn(e);
       } finally {
@@ -60,14 +49,14 @@ const RootLayoutInner = observer(() => {
     }
   }, [appIsReady]);
 
-  // Expo Router must mount during the first render. The native splash screen
-  // remains visible until `appIsReady`, so the router can initialize without
-  // briefly exposing the app UI.
   return (
     <>
       <StatusBar
-        backgroundColor={ConfigRepository.color.primary}
-        barStyle={ConfigRepository.color.onPrimary === "#000" ? "dark-content" : "light-content"}
+        barStyle={
+          ConfigRepository.color.onPrimary === "#000"
+            ? "dark-content"
+            : "light-content"
+        }
       />
       <Slot />
       <Toast />
@@ -77,10 +66,12 @@ const RootLayoutInner = observer(() => {
 
 export default function RootLayout() {
   return (
-    <SafeAreaProvider style={{ flex: 1 }}>
-      <StoreProvider>
-        <RootLayoutInner />
-      </StoreProvider>
-    </SafeAreaProvider>
+    <GestureHandlerRootView style={{ flex: 1 }}>
+      <SafeAreaProvider style={{ flex: 1 }}>
+        <StoreProvider>
+          <RootLayoutInner />
+        </StoreProvider>
+      </SafeAreaProvider>
+    </GestureHandlerRootView>
   );
 }

@@ -1,0 +1,773 @@
+uuid,nome,unidade,categoria,categoria_uuid
+00000000-0000-4000-8000-000000002405,Achocolatado Diet,Un,Achocolatados,2932ace5-453f-4532-8bd7-9200afa283e0
+4838403f-a6eb-4fb8-a16d-6846c57ed70b,Achocolatado em Pó,Un,Achocolatados,2932ace5-453f-4532-8bd7-9200afa283e0
+48a5215a-10da-414b-b5dc-6ea298783e93,Achocolatado Líquido,Un,Achocolatados,2932ace5-453f-4532-8bd7-9200afa283e0
+00000000-0000-4000-8000-000000002406,Achocolatado Zero,Un,Achocolatados,2932ace5-453f-4532-8bd7-9200afa283e0
+00000000-0000-4000-8000-000000002404,Bebida de Cacau,Un,Achocolatados,2932ace5-453f-4532-8bd7-9200afa283e0
+00000000-0000-4000-8000-000000002401,Cacau em Pó,Un,Achocolatados,2932ace5-453f-4532-8bd7-9200afa283e0
+00000000-0000-4000-8000-000000002402,Chocolate em Pó,Un,Achocolatados,2932ace5-453f-4532-8bd7-9200afa283e0
+00000000-0000-4000-8000-000000002403,Toddynho,Un,Achocolatados,2932ace5-453f-4532-8bd7-9200afa283e0
+00000000-0000-4000-8000-000000000401,Acém,Un,Açougue,a6b87490-bb3d-4edf-a4b0-054cc0aa31a2
+8aa55f43-1882-4a32-bc31-4365686757d3,Alcatra,Un,Açougue,a6b87490-bb3d-4edf-a4b0-054cc0aa31a2
+00000000-0000-4000-8000-000000000402,Bisteca Suína,Un,Açougue,a6b87490-bb3d-4edf-a4b0-054cc0aa31a2
+00000000-0000-4000-8000-000000000403,Carne Moída,Un,Açougue,a6b87490-bb3d-4edf-a4b0-054cc0aa31a2
+29014f80-4b27-4338-878f-33e3258e4c9b,Costela Suína,Un,Açougue,a6b87490-bb3d-4edf-a4b0-054cc0aa31a2
+00000000-0000-4000-8000-000000000404,Coxão Mole,Un,Açougue,a6b87490-bb3d-4edf-a4b0-054cc0aa31a2
+00000000-0000-4000-8000-000000000405,Cupim,Un,Açougue,a6b87490-bb3d-4edf-a4b0-054cc0aa31a2
+00000000-0000-4000-8000-000000000406,Filé Mignon,Un,Açougue,a6b87490-bb3d-4edf-a4b0-054cc0aa31a2
+00000000-0000-4000-8000-000000000407,Fraldinha,Un,Açougue,a6b87490-bb3d-4edf-a4b0-054cc0aa31a2
+316d8993-0af0-4d67-88db-ef7be19c4e05,Frango Inteiro,Un,Açougue,a6b87490-bb3d-4edf-a4b0-054cc0aa31a2
+76dbf6a7-ce0b-4987-8cc9-498749c02494,Linguiça,Un,Açougue,a6b87490-bb3d-4edf-a4b0-054cc0aa31a2
+00000000-0000-4000-8000-000000000408,Maminha,Un,Açougue,a6b87490-bb3d-4edf-a4b0-054cc0aa31a2
+00000000-0000-4000-8000-000000000409,Patinho,Un,Açougue,a6b87490-bb3d-4edf-a4b0-054cc0aa31a2
+00000000-0000-4000-8000-000000000410,Peito de Frango,Un,Açougue,a6b87490-bb3d-4edf-a4b0-054cc0aa31a2
+00000000-0000-4000-8000-000000000411,Pernil Suíno,Un,Açougue,a6b87490-bb3d-4edf-a4b0-054cc0aa31a2
+d0c9efa0-1cdb-4708-b1d4-5bb01266aa8f,Picanha,Un,Açougue,a6b87490-bb3d-4edf-a4b0-054cc0aa31a2
+00000000-0000-4000-8000-000000000412,Sobrecoxa de Frango,Un,Açougue,a6b87490-bb3d-4edf-a4b0-054cc0aa31a2
+298f8df8-de07-4915-9e88-0a59e0243650,Açúcar Cristal,Un,Adoçantes e Açúcar,8b96cdee-544f-4910-a69a-1cb530c4d58c
+00000000-0000-4000-8000-000000003203,Açúcar de Confeiteiro,Un,Adoçantes e Açúcar,8b96cdee-544f-4910-a69a-1cb530c4d58c
+00000000-0000-4000-8000-000000003202,Açúcar Demerara,Un,Adoçantes e Açúcar,8b96cdee-544f-4910-a69a-1cb530c4d58c
+00000000-0000-4000-8000-000000003201,Açúcar Mascavo,Un,Adoçantes e Açúcar,8b96cdee-544f-4910-a69a-1cb530c4d58c
+2a299f6a-7d61-4c64-9946-8bb894547013,Açúcar Refinado,Un,Adoçantes e Açúcar,8b96cdee-544f-4910-a69a-1cb530c4d58c
+00000000-0000-4000-8000-000000003204,Adoçante em Pó,Un,Adoçantes e Açúcar,8b96cdee-544f-4910-a69a-1cb530c4d58c
+3e9fd44d-d9b2-4452-bb0d-0f775f45e261,Adoçante Líquido,Un,Adoçantes e Açúcar,8b96cdee-544f-4910-a69a-1cb530c4d58c
+00000000-0000-4000-8000-000000003208,Eritritol,Un,Adoçantes e Açúcar,8b96cdee-544f-4910-a69a-1cb530c4d58c
+00000000-0000-4000-8000-000000003207,Melado,Un,Adoçantes e Açúcar,8b96cdee-544f-4910-a69a-1cb530c4d58c
+00000000-0000-4000-8000-000000003205,Stevia,Un,Adoçantes e Açúcar,8b96cdee-544f-4910-a69a-1cb530c4d58c
+00000000-0000-4000-8000-000000003206,Xilitol,Un,Adoçantes e Açúcar,8b96cdee-544f-4910-a69a-1cb530c4d58c
+00000000-0000-4000-8000-000000003604,Água Alcalina,Un,Águas,b5e0ba6c-b74c-4f22-9fab-4c8ebddcfe01
+00000000-0000-4000-8000-000000003602,Água com Gás Limão,Un,Águas,b5e0ba6c-b74c-4f22-9fab-4c8ebddcfe01
+686121d8-3e92-4462-aa59-7b7167ab9511,Água de Coco,Un,Águas,b5e0ba6c-b74c-4f22-9fab-4c8ebddcfe01
+00000000-0000-4000-8000-000000003606,Água de Coco Caixinha,Un,Águas,b5e0ba6c-b74c-4f22-9fab-4c8ebddcfe01
+00000000-0000-4000-8000-000000003601,Água Mineral 5L,Un,Águas,b5e0ba6c-b74c-4f22-9fab-4c8ebddcfe01
+b4e02509-788c-49b6-a023-3b7960673e33,Água Mineral com Gás,Un,Águas,b5e0ba6c-b74c-4f22-9fab-4c8ebddcfe01
+a52faec0-f872-4e5f-a312-5e26c6567b38,Água Mineral sem Gás,Un,Águas,b5e0ba6c-b74c-4f22-9fab-4c8ebddcfe01
+00000000-0000-4000-8000-000000003603,Água Saborizada,Un,Águas,b5e0ba6c-b74c-4f22-9fab-4c8ebddcfe01
+00000000-0000-4000-8000-000000003605,Água Tônica,Un,Águas,b5e0ba6c-b74c-4f22-9fab-4c8ebddcfe01
+00000000-0000-4000-8000-000000005507,Adoçante Diet,Un,Alimentos Diet e Light,f96219d4-7c2e-44e0-b2bf-5da32f3ca45e
+00000000-0000-4000-8000-000000005501,Biscoito Diet,Un,Alimentos Diet e Light,f96219d4-7c2e-44e0-b2bf-5da32f3ca45e
+5ce57cca-0362-42f0-b19c-b1d594d59fa0,Chocolate Diet,Un,Alimentos Diet e Light,f96219d4-7c2e-44e0-b2bf-5da32f3ca45e
+00000000-0000-4000-8000-000000005508,Doce de Leite Zero,Un,Alimentos Diet e Light,f96219d4-7c2e-44e0-b2bf-5da32f3ca45e
+bad11949-5d20-4a40-b01e-5860c969a649,Geleia Diet,Un,Alimentos Diet e Light,f96219d4-7c2e-44e0-b2bf-5da32f3ca45e
+00000000-0000-4000-8000-000000005502,Iogurte Light,Un,Alimentos Diet e Light,f96219d4-7c2e-44e0-b2bf-5da32f3ca45e
+00000000-0000-4000-8000-000000005503,Leite Condensado Light,Un,Alimentos Diet e Light,f96219d4-7c2e-44e0-b2bf-5da32f3ca45e
+00000000-0000-4000-8000-000000005504,Maionese Light,Un,Alimentos Diet e Light,f96219d4-7c2e-44e0-b2bf-5da32f3ca45e
+00000000-0000-4000-8000-000000005505,Pão Light,Un,Alimentos Diet e Light,f96219d4-7c2e-44e0-b2bf-5da32f3ca45e
+cf483531-5955-4661-8c0c-57a5a762d24e,Refrigerante Zero,Un,Alimentos Diet e Light,f96219d4-7c2e-44e0-b2bf-5da32f3ca45e
+00000000-0000-4000-8000-000000005506,Suco Zero,Un,Alimentos Diet e Light,f96219d4-7c2e-44e0-b2bf-5da32f3ca45e
+00000000-0000-4000-8000-000000005304,Biscoito para Bebê,Un,Alimentos Infantis,f7d8275a-47be-4d73-af06-51733fd1f457
+dd91a61b-b0f9-4064-be19-a8f704a9cdc6,Bolacha Infantil,Un,Alimentos Infantis,f7d8275a-47be-4d73-af06-51733fd1f457
+00000000-0000-4000-8000-000000005301,Cereal Infantil,Un,Alimentos Infantis,f7d8275a-47be-4d73-af06-51733fd1f457
+c3ce5c10-fdbb-4025-b220-c7e50141f839,Fórmula Infantil,Un,Alimentos Infantis,f7d8275a-47be-4d73-af06-51733fd1f457
+00000000-0000-4000-8000-000000005302,Leite Infantil,Un,Alimentos Infantis,f7d8275a-47be-4d73-af06-51733fd1f457
+00000000-0000-4000-8000-000000005306,Mingau Infantil,Un,Alimentos Infantis,f7d8275a-47be-4d73-af06-51733fd1f457
+e2f5d161-eb5d-4785-898e-05a82e4477e3,Papinha,Un,Alimentos Infantis,f7d8275a-47be-4d73-af06-51733fd1f457
+00000000-0000-4000-8000-000000005307,Papinha de Frutas,Un,Alimentos Infantis,f7d8275a-47be-4d73-af06-51733fd1f457
+00000000-0000-4000-8000-000000005308,Papinha de Legumes,Un,Alimentos Infantis,f7d8275a-47be-4d73-af06-51733fd1f457
+00000000-0000-4000-8000-000000005305,Purê Infantil,Un,Alimentos Infantis,f7d8275a-47be-4d73-af06-51733fd1f457
+00000000-0000-4000-8000-000000005303,Suco Infantil,Un,Alimentos Infantis,f7d8275a-47be-4d73-af06-51733fd1f457
+00000000-0000-4000-8000-000000005408,Açúcar de Coco,Un,Alimentos Naturais e Integrais,56f4234d-3917-40b1-b958-80c1433e559b
+e7433bbb-6fdd-46d6-ba61-114dd2ffdff4,Arroz Integral,Un,Alimentos Naturais e Integrais,56f4234d-3917-40b1-b958-80c1433e559b
+0988bf16-55d6-4707-a215-6323edfb5af4,Castanhas,Un,Alimentos Naturais e Integrais,56f4234d-3917-40b1-b958-80c1433e559b
+00000000-0000-4000-8000-000000005401,Chia,Un,Alimentos Naturais e Integrais,56f4234d-3917-40b1-b958-80c1433e559b
+00000000-0000-4000-8000-000000005402,Farinha de Amêndoas,Un,Alimentos Naturais e Integrais,56f4234d-3917-40b1-b958-80c1433e559b
+00000000-0000-4000-8000-000000005403,Gergelim,Un,Alimentos Naturais e Integrais,56f4234d-3917-40b1-b958-80c1433e559b
+c0e9a730-539a-476b-b45f-3573af3eac56,Pão Integral (natural),Un,Alimentos Naturais e Integrais,56f4234d-3917-40b1-b958-80c1433e559b
+00000000-0000-4000-8000-000000005404,Pasta de Amendoim,Un,Alimentos Naturais e Integrais,56f4234d-3917-40b1-b958-80c1433e559b
+00000000-0000-4000-8000-000000005405,Semente de Abóbora,Un,Alimentos Naturais e Integrais,56f4234d-3917-40b1-b958-80c1433e559b
+00000000-0000-4000-8000-000000005406,Semente de Girassol,Un,Alimentos Naturais e Integrais,56f4234d-3917-40b1-b958-80c1433e559b
+00000000-0000-4000-8000-000000005407,Tofu,Un,Alimentos Naturais e Integrais,56f4234d-3917-40b1-b958-80c1433e559b
+00000000-0000-4000-8000-000000005606,Carne Vegetal,Un,Alimentos Veganos,d9f1131c-48b4-47e1-aa52-a81459f76c96
+00000000-0000-4000-8000-000000005608,Creme de Leite Vegano,Un,Alimentos Veganos,d9f1131c-48b4-47e1-aa52-a81459f76c96
+b8c16e9e-0b01-48f9-bfce-5a515fa8e024,Hambúrguer Vegetal,Un,Alimentos Veganos,d9f1131c-48b4-47e1-aa52-a81459f76c96
+00000000-0000-4000-8000-000000005602,Iogurte Vegano,Un,Alimentos Veganos,d9f1131c-48b4-47e1-aa52-a81459f76c96
+cdfbfeba-3d9c-4473-8f54-90a2241a4b4b,Leite Vegetal,Un,Alimentos Veganos,d9f1131c-48b4-47e1-aa52-a81459f76c96
+00000000-0000-4000-8000-000000005604,Maionese Vegana,Un,Alimentos Veganos,d9f1131c-48b4-47e1-aa52-a81459f76c96
+00000000-0000-4000-8000-000000005603,Manteiga Vegana,Un,Alimentos Veganos,d9f1131c-48b4-47e1-aa52-a81459f76c96
+00000000-0000-4000-8000-000000005607,Nuggets Veganos,Un,Alimentos Veganos,d9f1131c-48b4-47e1-aa52-a81459f76c96
+8c560424-21b9-4f5a-885a-95894e5d3d16,Queijo Vegano,Un,Alimentos Veganos,d9f1131c-48b4-47e1-aa52-a81459f76c96
+00000000-0000-4000-8000-000000005605,Salsicha Vegana,Un,Alimentos Veganos,d9f1131c-48b4-47e1-aa52-a81459f76c96
+00000000-0000-4000-8000-000000005601,Tofu Defumado,Un,Alimentos Veganos,d9f1131c-48b4-47e1-aa52-a81459f76c96
+00000000-0000-4000-8000-000000001602,Arroz Arbóreo,Un,Arroz e Feijão,0888ede8-66a1-41a3-b268-bb0d9fa924f8
+5099cfa4-971e-4353-8fea-db79cb133275,Arroz Branco,Un,Arroz e Feijão,0888ede8-66a1-41a3-b268-bb0d9fa924f8
+00000000-0000-4000-8000-000000001608,Arroz Integral Orgânico,Un,Arroz e Feijão,0888ede8-66a1-41a3-b268-bb0d9fa924f8
+00000000-0000-4000-8000-000000001603,Arroz para Sushi,Un,Arroz e Feijão,0888ede8-66a1-41a3-b268-bb0d9fa924f8
+00000000-0000-4000-8000-000000001601,Arroz Parboilizado,Un,Arroz e Feijão,0888ede8-66a1-41a3-b268-bb0d9fa924f8
+00000000-0000-4000-8000-000000001604,Feijão Branco,Un,Arroz e Feijão,0888ede8-66a1-41a3-b268-bb0d9fa924f8
+2e0c9eac-7009-4539-ae9f-99e1b5912a36,Feijão Carioca,Un,Arroz e Feijão,0888ede8-66a1-41a3-b268-bb0d9fa924f8
+00000000-0000-4000-8000-000000001607,Feijão de Corda,Un,Arroz e Feijão,0888ede8-66a1-41a3-b268-bb0d9fa924f8
+00000000-0000-4000-8000-000000001605,Feijão Fradinho,Un,Arroz e Feijão,0888ede8-66a1-41a3-b268-bb0d9fa924f8
+feb127c6-21e8-4b78-b775-879041741880,Feijão Preto,Un,Arroz e Feijão,0888ede8-66a1-41a3-b268-bb0d9fa924f8
+00000000-0000-4000-8000-000000001606,Feijão Vermelho,Un,Arroz e Feijão,0888ede8-66a1-41a3-b268-bb0d9fa924f8
+00000000-0000-4000-8000-000000006602,Aditivo para Radiador,Un,Automotivo,dc4642ba-9b4c-426b-b5ee-ce6ff29712be
+d1842ab2-64e3-46fd-9dc4-e297791349c6,Água para Radiador,Un,Automotivo,dc4642ba-9b4c-426b-b5ee-ce6ff29712be
+4396a087-9f3b-438f-8dd4-58905a534517,Aromatizante de Carro,Un,Automotivo,dc4642ba-9b4c-426b-b5ee-ce6ff29712be
+00000000-0000-4000-8000-000000006606,Calibrador,Un,Automotivo,dc4642ba-9b4c-426b-b5ee-ce6ff29712be
+00000000-0000-4000-8000-000000006603,Cera Automotiva,Un,Automotivo,dc4642ba-9b4c-426b-b5ee-ce6ff29712be
+00000000-0000-4000-8000-000000006601,Fluido de Freio,Un,Automotivo,dc4642ba-9b4c-426b-b5ee-ce6ff29712be
+00000000-0000-4000-8000-000000006604,Limpa Para-brisa,Un,Automotivo,dc4642ba-9b4c-426b-b5ee-ce6ff29712be
+00000000-0000-4000-8000-000000006608,Limpador de Painel,Un,Automotivo,dc4642ba-9b4c-426b-b5ee-ce6ff29712be
+c21d827c-0a99-44bf-b9e9-dde84745c7ca,Óleo de Motor,Un,Automotivo,dc4642ba-9b4c-426b-b5ee-ce6ff29712be
+00000000-0000-4000-8000-000000006607,Pano de Microfibra Automotivo,Un,Automotivo,dc4642ba-9b4c-426b-b5ee-ce6ff29712be
+00000000-0000-4000-8000-000000006605,Pneu,Un,Automotivo,dc4642ba-9b4c-426b-b5ee-ce6ff29712be
+00000000-0000-4000-8000-000000002802,Bala de Caramelo,Un,Balas e Guloseimas,ec7e2516-d4e4-4eeb-9dc8-9dfabae543be
+c83d13fc-256d-4e5f-874d-53c33c3443b1,Bala de Goma,Un,Balas e Guloseimas,ec7e2516-d4e4-4eeb-9dc8-9dfabae543be
+00000000-0000-4000-8000-000000002801,Bala de Hortelã,Un,Balas e Guloseimas,ec7e2516-d4e4-4eeb-9dc8-9dfabae543be
+a5d518fe-d3b5-4250-b482-3bad86a35cbb,Chiclete,Un,Balas e Guloseimas,ec7e2516-d4e4-4eeb-9dc8-9dfabae543be
+00000000-0000-4000-8000-000000002803,Chiclete sem Açúcar,Un,Balas e Guloseimas,ec7e2516-d4e4-4eeb-9dc8-9dfabae543be
+00000000-0000-4000-8000-000000002807,Doce de Amendoim,Un,Balas e Guloseimas,ec7e2516-d4e4-4eeb-9dc8-9dfabae543be
+00000000-0000-4000-8000-000000002804,Jujuba,Un,Balas e Guloseimas,ec7e2516-d4e4-4eeb-9dc8-9dfabae543be
+00000000-0000-4000-8000-000000002808,Maria Mole,Un,Balas e Guloseimas,ec7e2516-d4e4-4eeb-9dc8-9dfabae543be
+00000000-0000-4000-8000-000000002805,Pastilha,Un,Balas e Guloseimas,ec7e2516-d4e4-4eeb-9dc8-9dfabae543be
+51d98eaf-76ac-4b6e-8eb7-7ce41ce030e9,Pirulito,Un,Balas e Guloseimas,ec7e2516-d4e4-4eeb-9dc8-9dfabae543be
+00000000-0000-4000-8000-000000002806,Torrone,Un,Balas e Guloseimas,ec7e2516-d4e4-4eeb-9dc8-9dfabae543be
+00000000-0000-4000-8000-000000003106,Barra de Amendoim,Un,Barras de Cereal,7966eee7-f7fc-4306-8776-6e6a1dd1ce03
+00000000-0000-4000-8000-000000003104,Barra de Aveia,Un,Barras de Cereal,7966eee7-f7fc-4306-8776-6e6a1dd1ce03
+00000000-0000-4000-8000-000000003101,Barra de Banana,Un,Barras de Cereal,7966eee7-f7fc-4306-8776-6e6a1dd1ce03
+00000000-0000-4000-8000-000000003102,Barra de Castanhas,Un,Barras de Cereal,7966eee7-f7fc-4306-8776-6e6a1dd1ce03
+f9bfbf91-cdba-4101-ab6a-894a5e669d01,Barra de Cereal de Chocolate,Un,Barras de Cereal,7966eee7-f7fc-4306-8776-6e6a1dd1ce03
+8a4ac80e-907c-4a88-8261-bea8421c7544,Barra de Cereal de Frutas,Un,Barras de Cereal,7966eee7-f7fc-4306-8776-6e6a1dd1ce03
+00000000-0000-4000-8000-000000003103,Barra de Proteína,Un,Barras de Cereal,7966eee7-f7fc-4306-8776-6e6a1dd1ce03
+00000000-0000-4000-8000-000000003105,Barra sem Açúcar,Un,Barras de Cereal,7966eee7-f7fc-4306-8776-6e6a1dd1ce03
+00000000-0000-4000-8000-000000005202,Chupeta,Un,Bebês,3c11d710-379a-4d23-8d56-0308f24cc65e
+00000000-0000-4000-8000-000000005206,Colônia para Bebê,Un,Bebês,3c11d710-379a-4d23-8d56-0308f24cc65e
+00000000-0000-4000-8000-000000005207,Copo de Transição,Un,Bebês,3c11d710-379a-4d23-8d56-0308f24cc65e
+5c9eab2d-9177-43c8-adef-a797c162d077,Lenço Umedecido Infantil,Un,Bebês,3c11d710-379a-4d23-8d56-0308f24cc65e
+00000000-0000-4000-8000-000000005201,Mamadeira,Un,Bebês,3c11d710-379a-4d23-8d56-0308f24cc65e
+00000000-0000-4000-8000-000000005203,Mordedor,Un,Bebês,3c11d710-379a-4d23-8d56-0308f24cc65e
+760477ef-9422-4334-8aa4-7212cf1adf66,Pomada para Assadura,Un,Bebês,3c11d710-379a-4d23-8d56-0308f24cc65e
+00000000-0000-4000-8000-000000005204,Sabonete para Bebê,Un,Bebês,3c11d710-379a-4d23-8d56-0308f24cc65e
+00000000-0000-4000-8000-000000005205,Shampoo para Bebê,Un,Bebês,3c11d710-379a-4d23-8d56-0308f24cc65e
+00000000-0000-4000-8000-000000005208,Termômetro Infantil,Un,Bebês,3c11d710-379a-4d23-8d56-0308f24cc65e
+00000000-0000-4000-8000-000000003707,Aperitivo,Un,Bebidas Alcoólicas,681a86ae-277b-48fa-b672-f7842f31145d
+00000000-0000-4000-8000-000000003705,Conhaque,Un,Bebidas Alcoólicas,681a86ae-277b-48fa-b672-f7842f31145d
+00000000-0000-4000-8000-000000003708,Espumante,Un,Bebidas Alcoólicas,681a86ae-277b-48fa-b672-f7842f31145d
+fbdf47d4-9d70-49b1-998c-496246d15b41,Gin,Un,Bebidas Alcoólicas,681a86ae-277b-48fa-b672-f7842f31145d
+00000000-0000-4000-8000-000000003701,Licor,Un,Bebidas Alcoólicas,681a86ae-277b-48fa-b672-f7842f31145d
+00000000-0000-4000-8000-000000003702,Saquê,Un,Bebidas Alcoólicas,681a86ae-277b-48fa-b672-f7842f31145d
+00000000-0000-4000-8000-000000003706,Sidra,Un,Bebidas Alcoólicas,681a86ae-277b-48fa-b672-f7842f31145d
+00000000-0000-4000-8000-000000003703,Tequila,Un,Bebidas Alcoólicas,681a86ae-277b-48fa-b672-f7842f31145d
+00000000-0000-4000-8000-000000003704,Vermute,Un,Bebidas Alcoólicas,681a86ae-277b-48fa-b672-f7842f31145d
+f192a3bb-e8dd-43be-bd9e-fafdc3e2ec33,Vodka,Un,Bebidas Alcoólicas,681a86ae-277b-48fa-b672-f7842f31145d
+00000000-0000-4000-8000-000000003302,Água Tônica,Un,Bebidas Não Alcoólicas,a4e2b3a0-b947-414e-92ca-2e333d550942
+00000000-0000-4000-8000-000000003306,Bebida de Soja,Un,Bebidas Não Alcoólicas,a4e2b3a0-b947-414e-92ca-2e333d550942
+00000000-0000-4000-8000-000000003303,Bebida Energética,Un,Bebidas Não Alcoólicas,a4e2b3a0-b947-414e-92ca-2e333d550942
+8714416d-b064-4ee1-8dd9-c9ac65ee2e36,Chá Gelado,Un,Bebidas Não Alcoólicas,a4e2b3a0-b947-414e-92ca-2e333d550942
+00000000-0000-4000-8000-000000003307,Chá Pronto,Un,Bebidas Não Alcoólicas,a4e2b3a0-b947-414e-92ca-2e333d550942
+00000000-0000-4000-8000-000000003301,Energético,Un,Bebidas Não Alcoólicas,a4e2b3a0-b947-414e-92ca-2e333d550942
+7000ac73-23fd-4f2a-a0bf-220e793d3100,Isotônico,Un,Bebidas Não Alcoólicas,a4e2b3a0-b947-414e-92ca-2e333d550942
+00000000-0000-4000-8000-000000003308,Isotônico Zero,Un,Bebidas Não Alcoólicas,a4e2b3a0-b947-414e-92ca-2e333d550942
+00000000-0000-4000-8000-000000003304,Kombucha,Un,Bebidas Não Alcoólicas,a4e2b3a0-b947-414e-92ca-2e333d550942
+00000000-0000-4000-8000-000000003305,Néctar de Fruta,Un,Bebidas Não Alcoólicas,a4e2b3a0-b947-414e-92ca-2e333d550942
+00000000-0000-4000-8000-000000002503,Biscoito de Arroz,Un,Biscoitos e Bolachas,46bb1bb8-1189-446d-8341-33c02119bac5
+00000000-0000-4000-8000-000000002501,Biscoito de Polvilho,Un,Biscoitos e Bolachas,46bb1bb8-1189-446d-8341-33c02119bac5
+00000000-0000-4000-8000-000000002502,Biscoito Integral,Un,Biscoitos e Bolachas,46bb1bb8-1189-446d-8341-33c02119bac5
+d074e4c9-784f-4e8e-9c9a-f336ef13b31b,Biscoito Maisena,Un,Biscoitos e Bolachas,46bb1bb8-1189-446d-8341-33c02119bac5
+4b78507d-6108-48b3-8572-61fbb6ed41e9,Biscoito Recheado,Un,Biscoitos e Bolachas,46bb1bb8-1189-446d-8341-33c02119bac5
+ccbd35be-05aa-4359-9bec-5b4844c5b227,Bolacha Água e Sal,Un,Biscoitos e Bolachas,46bb1bb8-1189-446d-8341-33c02119bac5
+00000000-0000-4000-8000-000000002504,Cookie,Un,Biscoitos e Bolachas,46bb1bb8-1189-446d-8341-33c02119bac5
+00000000-0000-4000-8000-000000002505,Cream Cracker,Un,Biscoitos e Bolachas,46bb1bb8-1189-446d-8341-33c02119bac5
+00000000-0000-4000-8000-000000002506,Rosquinha,Un,Biscoitos e Bolachas,46bb1bb8-1189-446d-8341-33c02119bac5
+00000000-0000-4000-8000-000000002508,Torradinha,Un,Biscoitos e Bolachas,46bb1bb8-1189-446d-8341-33c02119bac5
+00000000-0000-4000-8000-000000002507,Wafer,Un,Biscoitos e Bolachas,46bb1bb8-1189-446d-8341-33c02119bac5
+00000000-0000-4000-8000-000000006904,Bicicleta Infantil,Un,Brinquedos,f0a1f734-4b44-4549-8b96-9f1b8a988fe8
+00000000-0000-4000-8000-000000006903,Blocos de Montar,Un,Brinquedos,f0a1f734-4b44-4549-8b96-9f1b8a988fe8
+52a49b10-faf1-44ba-ae48-436a2e1b998a,Bola,Un,Brinquedos,f0a1f734-4b44-4549-8b96-9f1b8a988fe8
+26d7b8f5-c24f-4c2e-bd14-9224663e9881,Boneca,Un,Brinquedos,f0a1f734-4b44-4549-8b96-9f1b8a988fe8
+632942f9-218b-4371-a47b-d2a86c4faa62,Carrinho de Brinquedo,Un,Brinquedos,f0a1f734-4b44-4549-8b96-9f1b8a988fe8
+00000000-0000-4000-8000-000000006908,Corda de Pular,Un,Brinquedos,f0a1f734-4b44-4549-8b96-9f1b8a988fe8
+00000000-0000-4000-8000-000000006902,Jogo de Cartas,Un,Brinquedos,f0a1f734-4b44-4549-8b96-9f1b8a988fe8
+00000000-0000-4000-8000-000000006907,Massinha de Modelar,Un,Brinquedos,f0a1f734-4b44-4549-8b96-9f1b8a988fe8
+00000000-0000-4000-8000-000000006906,Patins,Un,Brinquedos,f0a1f734-4b44-4549-8b96-9f1b8a988fe8
+00000000-0000-4000-8000-000000006901,Quebra-cabeça,Un,Brinquedos,f0a1f734-4b44-4549-8b96-9f1b8a988fe8
+00000000-0000-4000-8000-000000006905,Ursinho de Pelúcia,Un,Brinquedos,f0a1f734-4b44-4549-8b96-9f1b8a988fe8
+00000000-0000-4000-8000-000000002301,Café em Cápsulas,Un,Café e Chá,a8ecbe0e-8ad0-41e4-9b99-f6daf743bd48
+00000000-0000-4000-8000-000000002302,Café Solúvel,Un,Café e Chá,a8ecbe0e-8ad0-41e4-9b99-f6daf743bd48
+9ca6c8ed-3275-46fa-be2a-f24fbe1558c5,Café Torrado e Moído,Un,Café e Chá,a8ecbe0e-8ad0-41e4-9b99-f6daf743bd48
+00000000-0000-4000-8000-000000002303,Cappuccino,Un,Café e Chá,a8ecbe0e-8ad0-41e4-9b99-f6daf743bd48
+39533e35-ff45-4574-933c-fd1e1722568b,Chá de Camomila,Un,Café e Chá,a8ecbe0e-8ad0-41e4-9b99-f6daf743bd48
+00000000-0000-4000-8000-000000002306,Chá de Erva-doce,Un,Café e Chá,a8ecbe0e-8ad0-41e4-9b99-f6daf743bd48
+00000000-0000-4000-8000-000000002305,Chá de Hortelã,Un,Café e Chá,a8ecbe0e-8ad0-41e4-9b99-f6daf743bd48
+3a3b537d-df0d-44df-8ac0-818dd1dabd7d,Chá Mate,Un,Café e Chá,a8ecbe0e-8ad0-41e4-9b99-f6daf743bd48
+00000000-0000-4000-8000-000000002307,Chá Preto,Un,Café e Chá,a8ecbe0e-8ad0-41e4-9b99-f6daf743bd48
+00000000-0000-4000-8000-000000002304,Chá Verde,Un,Café e Chá,a8ecbe0e-8ad0-41e4-9b99-f6daf743bd48
+00000000-0000-4000-8000-000000002308,Chimarrão,Un,Café e Chá,a8ecbe0e-8ad0-41e4-9b99-f6daf743bd48
+e30fac11-e18c-49f1-9a27-97116f956c57,Aveia em Flocos,Un,Cereais Matinais,2714c5fe-9df7-4c1a-a486-00b9eb0eb030
+00000000-0000-4000-8000-000000003007,Aveia Instantânea,Un,Cereais Matinais,2714c5fe-9df7-4c1a-a486-00b9eb0eb030
+00000000-0000-4000-8000-000000003001,Cereal de Chocolate,Un,Cereais Matinais,2714c5fe-9df7-4c1a-a486-00b9eb0eb030
+00000000-0000-4000-8000-000000003002,Cereal de Milho,Un,Cereais Matinais,2714c5fe-9df7-4c1a-a486-00b9eb0eb030
+00000000-0000-4000-8000-000000003008,Cereal sem Açúcar,Un,Cereais Matinais,2714c5fe-9df7-4c1a-a486-00b9eb0eb030
+00000000-0000-4000-8000-000000003004,Farelo de Aveia,Un,Cereais Matinais,2714c5fe-9df7-4c1a-a486-00b9eb0eb030
+00000000-0000-4000-8000-000000003005,Flocos de Milho,Un,Cereais Matinais,2714c5fe-9df7-4c1a-a486-00b9eb0eb030
+a939959d-f544-46ad-a7e0-e1b7a54153c8,Granola,Un,Cereais Matinais,2714c5fe-9df7-4c1a-a486-00b9eb0eb030
+00000000-0000-4000-8000-000000003006,Mix de Cereais,Un,Cereais Matinais,2714c5fe-9df7-4c1a-a486-00b9eb0eb030
+00000000-0000-4000-8000-000000003003,Muesli,Un,Cereais Matinais,2714c5fe-9df7-4c1a-a486-00b9eb0eb030
+74853c27-2da5-4817-a268-7e85167b5e00,Sucrilhos,Un,Cereais Matinais,2714c5fe-9df7-4c1a-a486-00b9eb0eb030
+7eeae2b5-49f4-4c42-9850-48e85cbc3ba7,Cerveja IPA,Un,Cervejas,da30c8e7-bc33-4d2f-aff7-40155bb1df4e
+00000000-0000-4000-8000-000000003801,Cerveja Lager,Un,Cervejas,da30c8e7-bc33-4d2f-aff7-40155bb1df4e
+00000000-0000-4000-8000-000000003807,Cerveja Malzbier,Un,Cervejas,da30c8e7-bc33-4d2f-aff7-40155bb1df4e
+00000000-0000-4000-8000-000000003804,Cerveja Pale Ale,Un,Cervejas,da30c8e7-bc33-4d2f-aff7-40155bb1df4e
+adf14c69-19ac-4ba0-8c84-f03e072ce292,Cerveja Pilsen,Un,Cervejas,da30c8e7-bc33-4d2f-aff7-40155bb1df4e
+00000000-0000-4000-8000-000000003805,Cerveja Porter,Un,Cervejas,da30c8e7-bc33-4d2f-aff7-40155bb1df4e
+00000000-0000-4000-8000-000000003806,Cerveja Puro Malte,Un,Cervejas,da30c8e7-bc33-4d2f-aff7-40155bb1df4e
+5226e09a-1442-4e78-b614-7fdd9333e915,Cerveja Sem Álcool,Un,Cervejas,da30c8e7-bc33-4d2f-aff7-40155bb1df4e
+00000000-0000-4000-8000-000000003808,Cerveja Session IPA,Un,Cervejas,da30c8e7-bc33-4d2f-aff7-40155bb1df4e
+00000000-0000-4000-8000-000000003803,Cerveja Stout,Un,Cervejas,da30c8e7-bc33-4d2f-aff7-40155bb1df4e
+00000000-0000-4000-8000-000000003802,Cerveja Weiss,Un,Cervejas,da30c8e7-bc33-4d2f-aff7-40155bb1df4e
+78527352-74a3-4755-b6f5-39290466fd95,Bombom,Un,Chocolates,417fdaa8-64fe-46cd-b41f-9658efba551b
+00000000-0000-4000-8000-000000002708,Chocolate 70% Cacau,Un,Chocolates,417fdaa8-64fe-46cd-b41f-9658efba551b
+9c4a9ecb-3d1f-4e86-92f2-afc5b20e004e,Chocolate Amargo,Un,Chocolates,417fdaa8-64fe-46cd-b41f-9658efba551b
+985c69bf-b983-4bef-9737-29e964a0b8da,Chocolate ao Leite,Un,Chocolates,417fdaa8-64fe-46cd-b41f-9658efba551b
+00000000-0000-4000-8000-000000002701,Chocolate Branco,Un,Chocolates,417fdaa8-64fe-46cd-b41f-9658efba551b
+00000000-0000-4000-8000-000000002703,Chocolate em Barra,Un,Chocolates,417fdaa8-64fe-46cd-b41f-9658efba551b
+00000000-0000-4000-8000-000000002702,Chocolate Meio Amargo,Un,Chocolates,417fdaa8-64fe-46cd-b41f-9658efba551b
+00000000-0000-4000-8000-000000002704,Chocolate para Cobertura,Un,Chocolates,417fdaa8-64fe-46cd-b41f-9658efba551b
+00000000-0000-4000-8000-000000002707,Gotas de Chocolate,Un,Chocolates,417fdaa8-64fe-46cd-b41f-9658efba551b
+00000000-0000-4000-8000-000000002706,Ovo de Páscoa,Un,Chocolates,417fdaa8-64fe-46cd-b41f-9658efba551b
+00000000-0000-4000-8000-000000002705,Trufa,Un,Chocolates,417fdaa8-64fe-46cd-b41f-9658efba551b
+00000000-0000-4000-8000-000000006002,Acendedor de Churrasco,Un,Churrasco,f769c0f0-fbd0-4650-aae9-1ddefac5d9bc
+6e957235-0548-49d8-89f4-415efe4a50f1,Carvão,Un,Churrasco,f769c0f0-fbd0-4650-aae9-1ddefac5d9bc
+00000000-0000-4000-8000-000000006005,Chimichurri,Un,Churrasco,f769c0f0-fbd0-4650-aae9-1ddefac5d9bc
+b8c190a3-2792-4626-beb9-d6d6931b2c84,Espeto de Churrasco,Un,Churrasco,f769c0f0-fbd0-4650-aae9-1ddefac5d9bc
+00000000-0000-4000-8000-000000006003,Faca para Churrasco,Un,Churrasco,f769c0f0-fbd0-4650-aae9-1ddefac5d9bc
+00000000-0000-4000-8000-000000006006,Farofa Pronta,Un,Churrasco,f769c0f0-fbd0-4650-aae9-1ddefac5d9bc
+00000000-0000-4000-8000-000000006001,Grelha,Un,Churrasco,f769c0f0-fbd0-4650-aae9-1ddefac5d9bc
+00000000-0000-4000-8000-000000006008,Luvas Térmicas,Un,Churrasco,f769c0f0-fbd0-4650-aae9-1ddefac5d9bc
+00000000-0000-4000-8000-000000006007,Pão de Alho,Un,Churrasco,f769c0f0-fbd0-4650-aae9-1ddefac5d9bc
+1efba940-123f-47f5-8582-fa0ba05d2141,Sal Grosso,Un,Churrasco,f769c0f0-fbd0-4650-aae9-1ddefac5d9bc
+00000000-0000-4000-8000-000000006004,Tábua para Churrasco,Un,Churrasco,f769c0f0-fbd0-4650-aae9-1ddefac5d9bc
+00000000-0000-4000-8000-000000001201,Bolo de Cenoura,Un,Confeitaria,5850dbcc-ade7-45e0-a2ef-1628cee53e23
+fe1e897f-be32-4aaf-aeec-a19076093bed,Bolo de Chocolate,Un,Confeitaria,5850dbcc-ade7-45e0-a2ef-1628cee53e23
+00000000-0000-4000-8000-000000001202,Bolo de Fubá,Un,Confeitaria,5850dbcc-ade7-45e0-a2ef-1628cee53e23
+00000000-0000-4000-8000-000000001203,Bolo Inglês,Un,Confeitaria,5850dbcc-ade7-45e0-a2ef-1628cee53e23
+00000000-0000-4000-8000-000000001204,Brigadeiro,Un,Confeitaria,5850dbcc-ade7-45e0-a2ef-1628cee53e23
+00000000-0000-4000-8000-000000001205,Cupcake,Un,Confeitaria,5850dbcc-ade7-45e0-a2ef-1628cee53e23
+00000000-0000-4000-8000-000000001206,Éclair,Un,Confeitaria,5850dbcc-ade7-45e0-a2ef-1628cee53e23
+00000000-0000-4000-8000-000000001207,Pavê,Un,Confeitaria,5850dbcc-ade7-45e0-a2ef-1628cee53e23
+856b2c7a-a113-4e65-b9ad-6de6fa7642b3,Torta de Limão,Un,Confeitaria,5850dbcc-ade7-45e0-a2ef-1628cee53e23
+00000000-0000-4000-8000-000000001208,Torta de Morango,Un,Confeitaria,5850dbcc-ade7-45e0-a2ef-1628cee53e23
+00000000-0000-4000-8000-000000001308,Açaí Congelado,Un,Congelados,6535389a-76b2-4bfb-98e6-7dfa8acdf23f
+2c6e724a-a7a5-49c6-b165-342f14ac064c,Batata Frita Congelada,Un,Congelados,6535389a-76b2-4bfb-98e6-7dfa8acdf23f
+00000000-0000-4000-8000-000000001301,Hambúrguer Congelado,Un,Congelados,6535389a-76b2-4bfb-98e6-7dfa8acdf23f
+2283b1e7-453a-48cb-8495-5ac53a344357,Lasanha Congelada,Un,Congelados,6535389a-76b2-4bfb-98e6-7dfa8acdf23f
+00000000-0000-4000-8000-000000001302,Nuggets,Un,Congelados,6535389a-76b2-4bfb-98e6-7dfa8acdf23f
+00000000-0000-4000-8000-000000001303,Pão de Queijo Congelado,Un,Congelados,6535389a-76b2-4bfb-98e6-7dfa8acdf23f
+fd6278f6-1808-4c84-ba4f-5b6d7a56b824,Pizza Congelada,Un,Congelados,6535389a-76b2-4bfb-98e6-7dfa8acdf23f
+00000000-0000-4000-8000-000000001304,Polpa de Fruta,Un,Congelados,6535389a-76b2-4bfb-98e6-7dfa8acdf23f
+00000000-0000-4000-8000-000000001305,Sopa Congelada,Un,Congelados,6535389a-76b2-4bfb-98e6-7dfa8acdf23f
+00000000-0000-4000-8000-000000001306,Vegetais Congelados,Un,Congelados,6535389a-76b2-4bfb-98e6-7dfa8acdf23f
+00000000-0000-4000-8000-000000001307,Waffle Congelado,Un,Congelados,6535389a-76b2-4bfb-98e6-7dfa8acdf23f
+00000000-0000-4000-8000-000000004401,Base Facial,Un,Cosméticos,9760e20a-2dc6-40fa-a073-4c3a5e2f7229
+97fd41ee-8dca-4483-b698-bb3b47f611e1,Batom,Un,Cosméticos,9760e20a-2dc6-40fa-a073-4c3a5e2f7229
+00000000-0000-4000-8000-000000004402,Corretivo,Un,Cosméticos,9760e20a-2dc6-40fa-a073-4c3a5e2f7229
+00000000-0000-4000-8000-000000004403,Demaquilante,Un,Cosméticos,9760e20a-2dc6-40fa-a073-4c3a5e2f7229
+00000000-0000-4000-8000-000000004404,Esmalte,Un,Cosméticos,9760e20a-2dc6-40fa-a073-4c3a5e2f7229
+5c0322bb-0b48-4e3d-aa84-cf884ad3d2c6,Hidratante Corporal,Un,Cosméticos,9760e20a-2dc6-40fa-a073-4c3a5e2f7229
+00000000-0000-4000-8000-000000004405,Perfume,Un,Cosméticos,9760e20a-2dc6-40fa-a073-4c3a5e2f7229
+00000000-0000-4000-8000-000000004406,Pó Compacto,Un,Cosméticos,9760e20a-2dc6-40fa-a073-4c3a5e2f7229
+00000000-0000-4000-8000-000000004407,Protetor Labial,Un,Cosméticos,9760e20a-2dc6-40fa-a073-4c3a5e2f7229
+89a2a0ce-ee1f-49aa-be38-58386aa4ca90,Protetor Solar,Un,Cosméticos,9760e20a-2dc6-40fa-a073-4c3a5e2f7229
+00000000-0000-4000-8000-000000004408,Sérum Facial,Un,Cosméticos,9760e20a-2dc6-40fa-a073-4c3a5e2f7229
+00000000-0000-4000-8000-000000004307,Antisséptico Bucal,Un,Cuidados Bucais,fd8c87ba-d98b-4cf1-9449-2eff1558817b
+00000000-0000-4000-8000-000000004306,Clareador Dental,Un,Cuidados Bucais,fd8c87ba-d98b-4cf1-9449-2eff1558817b
+74606695-2ea2-43b5-86df-2c0fc153e9ac,Creme Dental,Un,Cuidados Bucais,fd8c87ba-d98b-4cf1-9449-2eff1558817b
+eddc29ca-811d-4ede-b546-ec87f35caa9e,Enxaguante Bucal,Un,Cuidados Bucais,fd8c87ba-d98b-4cf1-9449-2eff1558817b
+89b8d104-4b60-4ded-b841-fdbe2696e712,Escova de Dente,Un,Cuidados Bucais,fd8c87ba-d98b-4cf1-9449-2eff1558817b
+00000000-0000-4000-8000-000000004301,Escova Elétrica,Un,Cuidados Bucais,fd8c87ba-d98b-4cf1-9449-2eff1558817b
+00000000-0000-4000-8000-000000004302,Escova Infantil,Un,Cuidados Bucais,fd8c87ba-d98b-4cf1-9449-2eff1558817b
+00000000-0000-4000-8000-000000004308,Escova Interdental,Un,Cuidados Bucais,fd8c87ba-d98b-4cf1-9449-2eff1558817b
+eb69b9bd-a119-4548-a4f6-1cba85221183,Fio Dental,Un,Cuidados Bucais,fd8c87ba-d98b-4cf1-9449-2eff1558817b
+00000000-0000-4000-8000-000000004305,Fita Dental,Un,Cuidados Bucais,fd8c87ba-d98b-4cf1-9449-2eff1558817b
+00000000-0000-4000-8000-000000004304,Limpador de Língua,Un,Cuidados Bucais,fd8c87ba-d98b-4cf1-9449-2eff1558817b
+00000000-0000-4000-8000-000000004303,Pasta de Dente Infantil,Un,Cuidados Bucais,fd8c87ba-d98b-4cf1-9449-2eff1558817b
+a903b717-c0d2-456d-bf71-e95c7a360589,Condicionador,Un,Cuidados com o Cabelo,0b4c8db4-89b1-4e01-ae3f-5410169aabd1
+571c2692-51ef-47b1-9abb-f95079aa3fad,Creme para Pentear,Un,Cuidados com o Cabelo,0b4c8db4-89b1-4e01-ae3f-5410169aabd1
+00000000-0000-4000-8000-000000004205,Gel para Cabelo,Un,Cuidados com o Cabelo,0b4c8db4-89b1-4e01-ae3f-5410169aabd1
+00000000-0000-4000-8000-000000004208,Leave-in,Un,Cuidados com o Cabelo,0b4c8db4-89b1-4e01-ae3f-5410169aabd1
+00000000-0000-4000-8000-000000004201,Máscara Capilar,Un,Cuidados com o Cabelo,0b4c8db4-89b1-4e01-ae3f-5410169aabd1
+00000000-0000-4000-8000-000000004202,Óleo Capilar,Un,Cuidados com o Cabelo,0b4c8db4-89b1-4e01-ae3f-5410169aabd1
+4f182d55-bf72-4472-b2e0-fa666b956bff,Shampoo,Un,Cuidados com o Cabelo,0b4c8db4-89b1-4e01-ae3f-5410169aabd1
+00000000-0000-4000-8000-000000004207,Shampoo Anticaspa,Un,Cuidados com o Cabelo,0b4c8db4-89b1-4e01-ae3f-5410169aabd1
+00000000-0000-4000-8000-000000004206,Spray Fixador,Un,Cuidados com o Cabelo,0b4c8db4-89b1-4e01-ae3f-5410169aabd1
+00000000-0000-4000-8000-000000004204,Tintura,Un,Cuidados com o Cabelo,0b4c8db4-89b1-4e01-ae3f-5410169aabd1
+00000000-0000-4000-8000-000000004203,Tonalizante,Un,Cuidados com o Cabelo,0b4c8db4-89b1-4e01-ae3f-5410169aabd1
+00000000-0000-4000-8000-000000005007,Canudo,Un,Descartáveis,cdda05f1-c716-4b0a-b0f9-39382f863277
+f18e9ff3-ff3a-4248-b06d-cc30c7014117,Copo Descartável,Un,Descartáveis,cdda05f1-c716-4b0a-b0f9-39382f863277
+00000000-0000-4000-8000-000000005004,Filme Plástico,Un,Descartáveis,cdda05f1-c716-4b0a-b0f9-39382f863277
+707b31e1-9343-44e6-aad2-3ccb929c7512,Guardanapo de Papel,Un,Descartáveis,cdda05f1-c716-4b0a-b0f9-39382f863277
+00000000-0000-4000-8000-000000005002,Marmita de Alumínio,Un,Descartáveis,cdda05f1-c716-4b0a-b0f9-39382f863277
+00000000-0000-4000-8000-000000005008,Palito de Dente,Un,Descartáveis,cdda05f1-c716-4b0a-b0f9-39382f863277
+00000000-0000-4000-8000-000000005005,Papel Alumínio,Un,Descartáveis,cdda05f1-c716-4b0a-b0f9-39382f863277
+00000000-0000-4000-8000-000000005006,Papel Manteiga,Un,Descartáveis,cdda05f1-c716-4b0a-b0f9-39382f863277
+a4c73e33-7aa9-43fc-97f8-4fc708100242,Prato Descartável,Un,Descartáveis,cdda05f1-c716-4b0a-b0f9-39382f863277
+00000000-0000-4000-8000-000000005003,Saco para Lixo,Un,Descartáveis,cdda05f1-c716-4b0a-b0f9-39382f863277
+00000000-0000-4000-8000-000000005001,Talher Descartável,Un,Descartáveis,cdda05f1-c716-4b0a-b0f9-39382f863277
+00000000-0000-4000-8000-000000004001,Bourbon,Un,Destilados,a8a901f0-32f7-4361-84cc-7b0b1afbc88e
+00000000-0000-4000-8000-000000004002,Brandy,Un,Destilados,a8a901f0-32f7-4361-84cc-7b0b1afbc88e
+9e2dc607-bce0-4c4e-a174-aef904202453,Cachaça,Un,Destilados,a8a901f0-32f7-4361-84cc-7b0b1afbc88e
+00000000-0000-4000-8000-000000004008,Cachaça Envelhecida,Un,Destilados,a8a901f0-32f7-4361-84cc-7b0b1afbc88e
+00000000-0000-4000-8000-000000004003,Cointreau,Un,Destilados,a8a901f0-32f7-4361-84cc-7b0b1afbc88e
+00000000-0000-4000-8000-000000004004,Licor de Café,Un,Destilados,a8a901f0-32f7-4361-84cc-7b0b1afbc88e
+21628a75-d27f-4b99-b353-ac22faf41e7f,Rum,Un,Destilados,a8a901f0-32f7-4361-84cc-7b0b1afbc88e
+00000000-0000-4000-8000-000000004005,Tequila Prata,Un,Destilados,a8a901f0-32f7-4361-84cc-7b0b1afbc88e
+279ecaf6-5855-4f8e-a2bc-d6b324eee8b9,Whisky,Un,Destilados,a8a901f0-32f7-4361-84cc-7b0b1afbc88e
+00000000-0000-4000-8000-000000004006,Whisky Bourbon,Un,Destilados,a8a901f0-32f7-4361-84cc-7b0b1afbc88e
+00000000-0000-4000-8000-000000004007,Whisky Escocês,Un,Destilados,a8a901f0-32f7-4361-84cc-7b0b1afbc88e
+deb7d548-17b4-4711-90d6-bf818890cb0f,Doce de Leite,Un,Doces e Sobremesas,8d5aa568-c7ec-412d-91ab-7c86f74dc78a
+00000000-0000-4000-8000-000000002601,Gelatina,Un,Doces e Sobremesas,8d5aa568-c7ec-412d-91ab-7c86f74dc78a
+00000000-0000-4000-8000-000000002602,Geleia,Un,Doces e Sobremesas,8d5aa568-c7ec-412d-91ab-7c86f74dc78a
+00000000-0000-4000-8000-000000002603,Marshmallow,Un,Doces e Sobremesas,8d5aa568-c7ec-412d-91ab-7c86f74dc78a
+00000000-0000-4000-8000-000000002604,Mel,Un,Doces e Sobremesas,8d5aa568-c7ec-412d-91ab-7c86f74dc78a
+00000000-0000-4000-8000-000000002605,Paçoca,Un,Doces e Sobremesas,8d5aa568-c7ec-412d-91ab-7c86f74dc78a
+00000000-0000-4000-8000-000000002606,Pé de Moleque,Un,Doces e Sobremesas,8d5aa568-c7ec-412d-91ab-7c86f74dc78a
+496c4d7f-9d11-43c6-838e-2a8d006a3187,Pudim (pó para preparo),Un,Doces e Sobremesas,8d5aa568-c7ec-412d-91ab-7c86f74dc78a
+00000000-0000-4000-8000-000000002607,Sagu,Un,Doces e Sobremesas,8d5aa568-c7ec-412d-91ab-7c86f74dc78a
+00000000-0000-4000-8000-000000002608,Suspiro,Un,Doces e Sobremesas,8d5aa568-c7ec-412d-91ab-7c86f74dc78a
+00000000-0000-4000-8000-000000005901,Air Fryer,Un,Eletroportáteis,de8355eb-9b80-44e9-aa67-7d33231c87c8
+00000000-0000-4000-8000-000000005902,Batedeira,Un,Eletroportáteis,de8355eb-9b80-44e9-aa67-7d33231c87c8
+aee05f96-f778-4079-8ebf-5524e150f862,Cafeteira Elétrica,Un,Eletroportáteis,de8355eb-9b80-44e9-aa67-7d33231c87c8
+00000000-0000-4000-8000-000000005903,Ferro de Passar,Un,Eletroportáteis,de8355eb-9b80-44e9-aa67-7d33231c87c8
+00000000-0000-4000-8000-000000005904,Forno Elétrico,Un,Eletroportáteis,de8355eb-9b80-44e9-aa67-7d33231c87c8
+00000000-0000-4000-8000-000000005905,Grill,Un,Eletroportáteis,de8355eb-9b80-44e9-aa67-7d33231c87c8
+e281d747-12a4-4da0-98e8-248d6fee8bf6,Liquidificador,Un,Eletroportáteis,de8355eb-9b80-44e9-aa67-7d33231c87c8
+00000000-0000-4000-8000-000000005906,Micro-ondas,Un,Eletroportáteis,de8355eb-9b80-44e9-aa67-7d33231c87c8
+00000000-0000-4000-8000-000000005907,Sanduicheira,Un,Eletroportáteis,de8355eb-9b80-44e9-aa67-7d33231c87c8
+00000000-0000-4000-8000-000000005908,Torradeira,Un,Eletroportáteis,de8355eb-9b80-44e9-aa67-7d33231c87c8
+030c1d46-a998-4bd2-ac47-d86a14b71b7d,Atum em Lata,Un,Enlatados e Conservas,fe35983e-d971-4fc3-990b-2ce706e28428
+00000000-0000-4000-8000-000000002101,Azeitona,Un,Enlatados e Conservas,fe35983e-d971-4fc3-990b-2ce706e28428
+00000000-0000-4000-8000-000000002102,Cogumelo em Conserva,Un,Enlatados e Conservas,fe35983e-d971-4fc3-990b-2ce706e28428
+032636ae-4fbf-4b37-abfb-55e67344256e,Ervilha em Conserva,Un,Enlatados e Conservas,fe35983e-d971-4fc3-990b-2ce706e28428
+00000000-0000-4000-8000-000000002108,Feijoada em Lata,Un,Enlatados e Conservas,fe35983e-d971-4fc3-990b-2ce706e28428
+028808b3-efd8-4be5-b14c-82f0cda66407,Milho em Conserva,Un,Enlatados e Conservas,fe35983e-d971-4fc3-990b-2ce706e28428
+00000000-0000-4000-8000-000000002103,Palmito,Un,Enlatados e Conservas,fe35983e-d971-4fc3-990b-2ce706e28428
+00000000-0000-4000-8000-000000002107,Pepino em Conserva,Un,Enlatados e Conservas,fe35983e-d971-4fc3-990b-2ce706e28428
+00000000-0000-4000-8000-000000002104,Sardinha em Lata,Un,Enlatados e Conservas,fe35983e-d971-4fc3-990b-2ce706e28428
+00000000-0000-4000-8000-000000002105,Seleta de Legumes,Un,Enlatados e Conservas,fe35983e-d971-4fc3-990b-2ce706e28428
+00000000-0000-4000-8000-000000002106,Tomate Pelado,Un,Enlatados e Conservas,fe35983e-d971-4fc3-990b-2ce706e28428
+00000000-0000-4000-8000-000000001801,Farinha de Arroz,Un,Farináceos,de5fd946-55d0-40b5-b836-9333b564facf
+17f270ee-c88a-4e37-940a-8fd278f760da,Farinha de Mandioca,Un,Farináceos,de5fd946-55d0-40b5-b836-9333b564facf
+00000000-0000-4000-8000-000000001802,Farinha de Milho,Un,Farináceos,de5fd946-55d0-40b5-b836-9333b564facf
+00000000-0000-4000-8000-000000001803,Farinha de Rosca,Un,Farináceos,de5fd946-55d0-40b5-b836-9333b564facf
+d0a3c34f-7bcc-46ca-9555-38456b154536,Farinha de Trigo,Un,Farináceos,de5fd946-55d0-40b5-b836-9333b564facf
+00000000-0000-4000-8000-000000001808,Farinha Integral,Un,Farináceos,de5fd946-55d0-40b5-b836-9333b564facf
+c5f0aa2a-b8be-4d5f-86b9-8448814f7307,Fubá,Un,Farináceos,de5fd946-55d0-40b5-b836-9333b564facf
+00000000-0000-4000-8000-000000001807,Mistura para Bolo,Un,Farináceos,de5fd946-55d0-40b5-b836-9333b564facf
+00000000-0000-4000-8000-000000001804,Polvilho Azedo,Un,Farináceos,de5fd946-55d0-40b5-b836-9333b564facf
+00000000-0000-4000-8000-000000001805,Polvilho Doce,Un,Farináceos,de5fd946-55d0-40b5-b836-9333b564facf
+00000000-0000-4000-8000-000000001806,Tapioca,Un,Farináceos,de5fd946-55d0-40b5-b836-9333b564facf
+7d549275-a763-4ba7-ac19-761001ca5180,Álcool em Gel,Un,Farmácia,13de2483-f0d9-474f-8d44-d8d79ed28721
+c51d51d9-b72e-45e1-b89a-5400a303f7af,Analgésico,Un,Farmácia,13de2483-f0d9-474f-8d44-d8d79ed28721
+00000000-0000-4000-8000-000000006301,Antialérgico,Un,Farmácia,13de2483-f0d9-474f-8d44-d8d79ed28721
+00000000-0000-4000-8000-000000006302,Antisséptico,Un,Farmácia,13de2483-f0d9-474f-8d44-d8d79ed28721
+00000000-0000-4000-8000-000000006308,Bandagem,Un,Farmácia,13de2483-f0d9-474f-8d44-d8d79ed28721
+9a282732-9e40-4ac1-8a30-ff7a061de6e2,Curativo Adesivo,Un,Farmácia,13de2483-f0d9-474f-8d44-d8d79ed28721
+00000000-0000-4000-8000-000000006303,Gaze,Un,Farmácia,13de2483-f0d9-474f-8d44-d8d79ed28721
+00000000-0000-4000-8000-000000006307,Máscara Descartável,Un,Farmácia,13de2483-f0d9-474f-8d44-d8d79ed28721
+00000000-0000-4000-8000-000000006306,Pomada Antisséptica,Un,Farmácia,13de2483-f0d9-474f-8d44-d8d79ed28721
+00000000-0000-4000-8000-000000006304,Soro Fisiológico,Un,Farmácia,13de2483-f0d9-474f-8d44-d8d79ed28721
+00000000-0000-4000-8000-000000006305,Termômetro,Un,Farmácia,13de2483-f0d9-474f-8d44-d8d79ed28721
+00000000-0000-4000-8000-000000006701,Alicate,Un,Ferramentas,a71bcec8-5ab8-42a2-914d-94c1414eae4c
+413d7832-1183-49d2-8785-4b46c846b882,Chave de Fenda,Un,Ferramentas,a71bcec8-5ab8-42a2-914d-94c1414eae4c
+00000000-0000-4000-8000-000000006702,Chave Inglesa,Un,Ferramentas,a71bcec8-5ab8-42a2-914d-94c1414eae4c
+00000000-0000-4000-8000-000000006703,Chave Phillips,Un,Ferramentas,a71bcec8-5ab8-42a2-914d-94c1414eae4c
+00000000-0000-4000-8000-000000006708,Estilete,Un,Ferramentas,a71bcec8-5ab8-42a2-914d-94c1414eae4c
+912c340c-ba2a-4c67-a048-f8443d66d39b,Fita Isolante,Un,Ferramentas,a71bcec8-5ab8-42a2-914d-94c1414eae4c
+00000000-0000-4000-8000-000000006704,Furadeira,Un,Ferramentas,a71bcec8-5ab8-42a2-914d-94c1414eae4c
+17a5c564-3fdf-4853-a109-cb962059843a,Martelo,Un,Ferramentas,a71bcec8-5ab8-42a2-914d-94c1414eae4c
+00000000-0000-4000-8000-000000006705,Parafuso,Un,Ferramentas,a71bcec8-5ab8-42a2-914d-94c1414eae4c
+00000000-0000-4000-8000-000000006706,Prego,Un,Ferramentas,a71bcec8-5ab8-42a2-914d-94c1414eae4c
+00000000-0000-4000-8000-000000006707,Trena,Un,Ferramentas,a71bcec8-5ab8-42a2-914d-94c1414eae4c
+00000000-0000-4000-8000-000000004507,Algodão Infantil,Un,Fraldas e Higiene Infantil,b8507853-0c59-4549-adcb-3856c650ebaa
+00000000-0000-4000-8000-000000004505,Colônia Infantil,Un,Fraldas e Higiene Infantil,b8507853-0c59-4549-adcb-3856c650ebaa
+00000000-0000-4000-8000-000000004502,Fralda de Pano,Un,Fraldas e Higiene Infantil,b8507853-0c59-4549-adcb-3856c650ebaa
+5ee32da2-aa7e-4e14-98ed-02054bbcda56,Fralda Descartável,Un,Fraldas e Higiene Infantil,b8507853-0c59-4549-adcb-3856c650ebaa
+00000000-0000-4000-8000-000000004501,Fralda para Natação,Un,Fraldas e Higiene Infantil,b8507853-0c59-4549-adcb-3856c650ebaa
+00000000-0000-4000-8000-000000004506,Hastes Flexíveis,Un,Fraldas e Higiene Infantil,b8507853-0c59-4549-adcb-3856c650ebaa
+00000000-0000-4000-8000-000000004508,Kit Higiene Infantil,Un,Fraldas e Higiene Infantil,b8507853-0c59-4549-adcb-3856c650ebaa
+b845539c-4190-4753-b597-06afc4c47373,Lenço Umedecido,Un,Fraldas e Higiene Infantil,b8507853-0c59-4549-adcb-3856c650ebaa
+00000000-0000-4000-8000-000000004504,Sabonete Infantil,Un,Fraldas e Higiene Infantil,b8507853-0c59-4549-adcb-3856c650ebaa
+00000000-0000-4000-8000-000000004503,Shampoo Infantil,Un,Fraldas e Higiene Infantil,b8507853-0c59-4549-adcb-3856c650ebaa
+00000000-0000-4000-8000-000000000601,Bacon,Un,Frios e Embutidos,c2cc6eb8-4078-4452-bdc9-34a445c8d7e4
+00000000-0000-4000-8000-000000000602,Blanquet de Peru,Un,Frios e Embutidos,c2cc6eb8-4078-4452-bdc9-34a445c8d7e4
+00000000-0000-4000-8000-000000000603,Copa,Un,Frios e Embutidos,c2cc6eb8-4078-4452-bdc9-34a445c8d7e4
+00000000-0000-4000-8000-000000000604,Linguiça Calabresa,Un,Frios e Embutidos,c2cc6eb8-4078-4452-bdc9-34a445c8d7e4
+00000000-0000-4000-8000-000000000605,Lombo Canadense,Un,Frios e Embutidos,c2cc6eb8-4078-4452-bdc9-34a445c8d7e4
+4d6dcdf0-8bd3-4664-bcd0-8f93bff7bf5d,Mortadela,Un,Frios e Embutidos,c2cc6eb8-4078-4452-bdc9-34a445c8d7e4
+00000000-0000-4000-8000-000000000606,Paio,Un,Frios e Embutidos,c2cc6eb8-4078-4452-bdc9-34a445c8d7e4
+d816f335-f971-4797-ba30-c9aa87f9b4fd,Peito de Peru,Un,Frios e Embutidos,c2cc6eb8-4078-4452-bdc9-34a445c8d7e4
+00000000-0000-4000-8000-000000000607,Peperoni,Un,Frios e Embutidos,c2cc6eb8-4078-4452-bdc9-34a445c8d7e4
+97d3a8b0-ed1d-402a-9562-b576d4ec3473,Presunto,Un,Frios e Embutidos,c2cc6eb8-4078-4452-bdc9-34a445c8d7e4
+8cfc97ef-2482-41ee-8b13-f0bfd5a1922a,Salame,Un,Frios e Embutidos,c2cc6eb8-4078-4452-bdc9-34a445c8d7e4
+00000000-0000-4000-8000-000000000608,Salsicha,Un,Frios e Embutidos,c2cc6eb8-4078-4452-bdc9-34a445c8d7e4
+00000000-0000-4000-8000-000000001701,Amaranto,Un,Grãos e Cereais,c203cd29-5288-4ebd-ba5e-fd129eac62e4
+00000000-0000-4000-8000-000000001708,Canjica,Un,Grãos e Cereais,c203cd29-5288-4ebd-ba5e-fd129eac62e4
+00000000-0000-4000-8000-000000001702,Cevada,Un,Grãos e Cereais,c203cd29-5288-4ebd-ba5e-fd129eac62e4
+00000000-0000-4000-8000-000000001703,Ervilha Seca,Un,Grãos e Cereais,c203cd29-5288-4ebd-ba5e-fd129eac62e4
+ae628ca7-aa9e-4609-abe0-9b98030ec48a,Grão de Bico,Un,Grãos e Cereais,c203cd29-5288-4ebd-ba5e-fd129eac62e4
+7c18296f-b980-4428-9bbb-a9ed6ec4984c,Lentilha,Un,Grãos e Cereais,c203cd29-5288-4ebd-ba5e-fd129eac62e4
+00000000-0000-4000-8000-000000001704,Linhaça,Un,Grãos e Cereais,c203cd29-5288-4ebd-ba5e-fd129eac62e4
+8f567dc9-1fa4-422e-9836-8e5a32d7530e,Milho,Un,Grãos e Cereais,c203cd29-5288-4ebd-ba5e-fd129eac62e4
+00000000-0000-4000-8000-000000001705,Quinoa,Un,Grãos e Cereais,c203cd29-5288-4ebd-ba5e-fd129eac62e4
+00000000-0000-4000-8000-000000001706,Soja em Grãos,Un,Grãos e Cereais,c203cd29-5288-4ebd-ba5e-fd129eac62e4
+00000000-0000-4000-8000-000000001707,Trigo para Quibe,Un,Grãos e Cereais,c203cd29-5288-4ebd-ba5e-fd129eac62e4
+407812fa-9798-4942-8d09-547cf257466c,Absorvente,Un,Higiene Pessoal,5cc01b89-488e-4575-bf5f-3ea899af3d93
+00000000-0000-4000-8000-000000004101,Algodão,Un,Higiene Pessoal,5cc01b89-488e-4575-bf5f-3ea899af3d93
+00000000-0000-4000-8000-000000004102,Aparelho de Barbear,Un,Higiene Pessoal,5cc01b89-488e-4575-bf5f-3ea899af3d93
+00000000-0000-4000-8000-000000004103,Cotonete,Un,Higiene Pessoal,5cc01b89-488e-4575-bf5f-3ea899af3d93
+83fb179e-bf5b-402d-974a-4bab77e3e4fd,Desodorante,Un,Higiene Pessoal,5cc01b89-488e-4575-bf5f-3ea899af3d93
+00000000-0000-4000-8000-000000004104,Desodorante Aerosol,Un,Higiene Pessoal,5cc01b89-488e-4575-bf5f-3ea899af3d93
+00000000-0000-4000-8000-000000004105,Lâmina de Barbear,Un,Higiene Pessoal,5cc01b89-488e-4575-bf5f-3ea899af3d93
+c5666c41-7cfc-4b02-86bb-64cc4da074c2,Papel Higiênico,Un,Higiene Pessoal,5cc01b89-488e-4575-bf5f-3ea899af3d93
+00000000-0000-4000-8000-000000004106,Papel Toalha,Un,Higiene Pessoal,5cc01b89-488e-4575-bf5f-3ea899af3d93
+7abdef61-fc27-4e96-b300-d6b356cae1d5,Sabonete,Un,Higiene Pessoal,5cc01b89-488e-4575-bf5f-3ea899af3d93
+00000000-0000-4000-8000-000000004107,Sabonete Líquido,Un,Higiene Pessoal,5cc01b89-488e-4575-bf5f-3ea899af3d93
+00000000-0000-4000-8000-000000004108,Talco,Un,Higiene Pessoal,5cc01b89-488e-4575-bf5f-3ea899af3d93
+00000000-0000-4000-8000-000000000002,Abacate,Un,Hortifruti (Frutas),fd4737cb-212c-42b2-9179-85319ee229d7
+00000000-0000-4000-8000-000000000001,Abacaxi,Un,Hortifruti (Frutas),fd4737cb-212c-42b2-9179-85319ee229d7
+00000000-0000-4000-8000-000000000003,Açaí,Un,Hortifruti (Frutas),fd4737cb-212c-42b2-9179-85319ee229d7
+00000000-0000-4000-8000-000000000004,Ameixa,Un,Hortifruti (Frutas),fd4737cb-212c-42b2-9179-85319ee229d7
+dbc8ec81-ab38-4788-a018-a5d3b522d108,Banana,Un,Hortifruti (Frutas),fd4737cb-212c-42b2-9179-85319ee229d7
+00000000-0000-4000-8000-000000000005,Caqui,Un,Hortifruti (Frutas),fd4737cb-212c-42b2-9179-85319ee229d7
+00000000-0000-4000-8000-000000000006,Goiaba,Un,Hortifruti (Frutas),fd4737cb-212c-42b2-9179-85319ee229d7
+00000000-0000-4000-8000-000000000007,Kiwi,Un,Hortifruti (Frutas),fd4737cb-212c-42b2-9179-85319ee229d7
+ad054c6f-a635-4029-8dde-1fa439ae293d,Laranja,Un,Hortifruti (Frutas),fd4737cb-212c-42b2-9179-85319ee229d7
+00000000-0000-4000-8000-000000000008,Limão,Un,Hortifruti (Frutas),fd4737cb-212c-42b2-9179-85319ee229d7
+c9cd8325-8c7f-42c2-9973-5ca9307a75ad,Maçã,Un,Hortifruti (Frutas),fd4737cb-212c-42b2-9179-85319ee229d7
+76076b0d-8008-4006-91da-f6dae4ecf440,Mamão,Un,Hortifruti (Frutas),fd4737cb-212c-42b2-9179-85319ee229d7
+00000000-0000-4000-8000-000000000009,Manga,Un,Hortifruti (Frutas),fd4737cb-212c-42b2-9179-85319ee229d7
+00000000-0000-4000-8000-000000000010,Maracujá,Un,Hortifruti (Frutas),fd4737cb-212c-42b2-9179-85319ee229d7
+00000000-0000-4000-8000-000000000011,Melancia,Un,Hortifruti (Frutas),fd4737cb-212c-42b2-9179-85319ee229d7
+00000000-0000-4000-8000-000000000012,Melão,Un,Hortifruti (Frutas),fd4737cb-212c-42b2-9179-85319ee229d7
+00000000-0000-4000-8000-000000000013,Morango,Un,Hortifruti (Frutas),fd4737cb-212c-42b2-9179-85319ee229d7
+00000000-0000-4000-8000-000000000014,Pera,Un,Hortifruti (Frutas),fd4737cb-212c-42b2-9179-85319ee229d7
+00000000-0000-4000-8000-000000000015,Pêssego,Un,Hortifruti (Frutas),fd4737cb-212c-42b2-9179-85319ee229d7
+00000000-0000-4000-8000-000000000016,Tangerina,Un,Hortifruti (Frutas),fd4737cb-212c-42b2-9179-85319ee229d7
+469a76e0-42be-445a-915f-e65d033f66fd,Uva,Un,Hortifruti (Frutas),fd4737cb-212c-42b2-9179-85319ee229d7
+00000000-0000-4000-8000-000000000202,Abóbora,Un,Hortifruti (Legumes),0c26d9fa-4e39-440f-883d-630d148909b3
+00000000-0000-4000-8000-000000000201,Abobrinha,Un,Hortifruti (Legumes),0c26d9fa-4e39-440f-883d-630d148909b3
+34e9414e-9ce2-4ef8-b3dc-ca0a606b29b6,Batata,Un,Hortifruti (Legumes),0c26d9fa-4e39-440f-883d-630d148909b3
+00000000-0000-4000-8000-000000000204,Berinjela,Un,Hortifruti (Legumes),0c26d9fa-4e39-440f-883d-630d148909b3
+00000000-0000-4000-8000-000000000203,Beterraba,Un,Hortifruti (Legumes),0c26d9fa-4e39-440f-883d-630d148909b3
+7ea2b253-f4a9-4d9f-970d-9e09b5e3f329,Cebola,Un,Hortifruti (Legumes),0c26d9fa-4e39-440f-883d-630d148909b3
+6a84dccb-e102-4eea-8f0e-893da7856418,Cenoura,Un,Hortifruti (Legumes),0c26d9fa-4e39-440f-883d-630d148909b3
+00000000-0000-4000-8000-000000000205,Chuchu,Un,Hortifruti (Legumes),0c26d9fa-4e39-440f-883d-630d148909b3
+00000000-0000-4000-8000-000000000206,Inhame,Un,Hortifruti (Legumes),0c26d9fa-4e39-440f-883d-630d148909b3
+00000000-0000-4000-8000-000000000207,Mandioca,Un,Hortifruti (Legumes),0c26d9fa-4e39-440f-883d-630d148909b3
+00000000-0000-4000-8000-000000000208,Milho Verde,Un,Hortifruti (Legumes),0c26d9fa-4e39-440f-883d-630d148909b3
+00000000-0000-4000-8000-000000000209,Pepino,Un,Hortifruti (Legumes),0c26d9fa-4e39-440f-883d-630d148909b3
+e8241e51-7434-49d2-89c5-dbfb1ef841a1,Pimentão,Un,Hortifruti (Legumes),0c26d9fa-4e39-440f-883d-630d148909b3
+00000000-0000-4000-8000-000000000210,Quiabo,Un,Hortifruti (Legumes),0c26d9fa-4e39-440f-883d-630d148909b3
+00000000-0000-4000-8000-000000000211,Rabanete,Un,Hortifruti (Legumes),0c26d9fa-4e39-440f-883d-630d148909b3
+d058940c-57be-48fb-878f-1bf790f3ffb2,Tomate,Un,Hortifruti (Legumes),0c26d9fa-4e39-440f-883d-630d148909b3
+00000000-0000-4000-8000-000000000212,Vagem,Un,Hortifruti (Legumes),0c26d9fa-4e39-440f-883d-630d148909b3
+00000000-0000-4000-8000-000000000102,Acelga,Un,Hortifruti (Verduras),b1cde2c0-169c-4aa4-8b73-f29b13a8f43e
+00000000-0000-4000-8000-000000000101,Agrião,Un,Hortifruti (Verduras),b1cde2c0-169c-4aa4-8b73-f29b13a8f43e
+9d48609b-70e3-45aa-a9f7-91ca99285947,Alface,Un,Hortifruti (Verduras),b1cde2c0-169c-4aa4-8b73-f29b13a8f43e
+00000000-0000-4000-8000-000000000103,Almeirão,Un,Hortifruti (Verduras),b1cde2c0-169c-4aa4-8b73-f29b13a8f43e
+00000000-0000-4000-8000-000000000104,Brócolis,Un,Hortifruti (Verduras),b1cde2c0-169c-4aa4-8b73-f29b13a8f43e
+00000000-0000-4000-8000-000000000105,Cebolinha,Un,Hortifruti (Verduras),b1cde2c0-169c-4aa4-8b73-f29b13a8f43e
+00000000-0000-4000-8000-000000000106,Coentro,Un,Hortifruti (Verduras),b1cde2c0-169c-4aa4-8b73-f29b13a8f43e
+5e6a62e3-2bee-4ada-87f5-57166798195d,Couve,Un,Hortifruti (Verduras),b1cde2c0-169c-4aa4-8b73-f29b13a8f43e
+00000000-0000-4000-8000-000000000107,Couve-flor,Un,Hortifruti (Verduras),b1cde2c0-169c-4aa4-8b73-f29b13a8f43e
+00000000-0000-4000-8000-000000000108,Escarola,Un,Hortifruti (Verduras),b1cde2c0-169c-4aa4-8b73-f29b13a8f43e
+91401021-624b-4152-a049-940574b5f272,Espinafre,Un,Hortifruti (Verduras),b1cde2c0-169c-4aa4-8b73-f29b13a8f43e
+00000000-0000-4000-8000-000000000109,Manjericão,Un,Hortifruti (Verduras),b1cde2c0-169c-4aa4-8b73-f29b13a8f43e
+00000000-0000-4000-8000-000000000110,Repolho,Un,Hortifruti (Verduras),b1cde2c0-169c-4aa4-8b73-f29b13a8f43e
+cad7f3c6-80ec-49d6-ac1d-ffedf8193dec,Rúcula,Un,Hortifruti (Verduras),b1cde2c0-169c-4aa4-8b73-f29b13a8f43e
+00000000-0000-4000-8000-000000000112,Salsão,Un,Hortifruti (Verduras),b1cde2c0-169c-4aa4-8b73-f29b13a8f43e
+00000000-0000-4000-8000-000000000111,Salsinha,Un,Hortifruti (Verduras),b1cde2c0-169c-4aa4-8b73-f29b13a8f43e
+00000000-0000-4000-8000-000000000901,Iogurte de Baunilha,Un,Iogurtes,6ff48e61-60cc-4903-8242-8e5d563fee19
+00000000-0000-4000-8000-000000000902,Iogurte de Coco,Un,Iogurtes,6ff48e61-60cc-4903-8242-8e5d563fee19
+829e97d3-3e89-42bb-b1c5-aff8168fa4fc,Iogurte de Morango,Un,Iogurtes,6ff48e61-60cc-4903-8242-8e5d563fee19
+00000000-0000-4000-8000-000000000903,Iogurte de Pêssego,Un,Iogurtes,6ff48e61-60cc-4903-8242-8e5d563fee19
+9a39de5b-9a51-4fdd-8ae0-d8529c5cbc59,Iogurte Grego,Un,Iogurtes,6ff48e61-60cc-4903-8242-8e5d563fee19
+42cbc9a7-302c-476a-a9ca-c7883d1802c9,Iogurte Natural,Un,Iogurtes,6ff48e61-60cc-4903-8242-8e5d563fee19
+00000000-0000-4000-8000-000000000908,Iogurte Proteico,Un,Iogurtes,6ff48e61-60cc-4903-8242-8e5d563fee19
+00000000-0000-4000-8000-000000000904,Iogurte sem Lactose,Un,Iogurtes,6ff48e61-60cc-4903-8242-8e5d563fee19
+00000000-0000-4000-8000-000000000905,Iogurte Zero,Un,Iogurtes,6ff48e61-60cc-4903-8242-8e5d563fee19
+00000000-0000-4000-8000-000000000906,Kefir,Un,Iogurtes,6ff48e61-60cc-4903-8242-8e5d563fee19
+00000000-0000-4000-8000-000000000907,Yakult,Un,Iogurtes,6ff48e61-60cc-4903-8242-8e5d563fee19
+00000000-0000-4000-8000-000000006506,Casca de Pinus,Un,Jardinagem,f7a56c10-3858-4f9b-a692-a912012d4fcc
+9675b395-6ed6-4bbe-8420-e208a61581ce,Fertilizante,Un,Jardinagem,f7a56c10-3858-4f9b-a692-a912012d4fcc
+00000000-0000-4000-8000-000000006507,Húmus,Un,Jardinagem,f7a56c10-3858-4f9b-a692-a912012d4fcc
+00000000-0000-4000-8000-000000006502,Mudas,Un,Jardinagem,f7a56c10-3858-4f9b-a692-a912012d4fcc
+00000000-0000-4000-8000-000000006504,Pá de Jardinagem,Un,Jardinagem,f7a56c10-3858-4f9b-a692-a912012d4fcc
+00000000-0000-4000-8000-000000006508,Pedras Decorativas,Un,Jardinagem,f7a56c10-3858-4f9b-a692-a912012d4fcc
+00000000-0000-4000-8000-000000006503,Regador,Un,Jardinagem,f7a56c10-3858-4f9b-a692-a912012d4fcc
+00000000-0000-4000-8000-000000006501,Sementes,Un,Jardinagem,f7a56c10-3858-4f9b-a692-a912012d4fcc
+0ce224ee-71cd-4342-8bfa-1b1047594cd0,Terra Adubada,Un,Jardinagem,f7a56c10-3858-4f9b-a692-a912012d4fcc
+00000000-0000-4000-8000-000000006505,Tesoura de Poda,Un,Jardinagem,f7a56c10-3858-4f9b-a692-a912012d4fcc
+e2167b5b-edf4-4b87-8018-3fe1e49bb3f9,Vaso de Planta,Un,Jardinagem,f7a56c10-3858-4f9b-a692-a912012d4fcc
+00000000-0000-4000-8000-000000000708,Bebida Láctea,Un,Laticínios,1ccf5184-1699-4eb7-a045-1f0e8d180668
+2f00f4db-0ba6-4bb0-be63-417467f15198,Creme de Leite,Un,Laticínios,1ccf5184-1699-4eb7-a045-1f0e8d180668
+c6a4281b-276c-4421-9a57-595d0fd8fda5,Leite Condensado,Un,Laticínios,1ccf5184-1699-4eb7-a045-1f0e8d180668
+00000000-0000-4000-8000-000000000701,Leite Desnatado,Un,Laticínios,1ccf5184-1699-4eb7-a045-1f0e8d180668
+00000000-0000-4000-8000-000000000704,Leite em Pó,Un,Laticínios,1ccf5184-1699-4eb7-a045-1f0e8d180668
+5c2b248c-0dde-4578-b84c-e32dff2e5524,Leite Integral,Un,Laticínios,1ccf5184-1699-4eb7-a045-1f0e8d180668
+00000000-0000-4000-8000-000000000703,Leite sem Lactose,Un,Laticínios,1ccf5184-1699-4eb7-a045-1f0e8d180668
+00000000-0000-4000-8000-000000000702,Leite Semidesnatado,Un,Laticínios,1ccf5184-1699-4eb7-a045-1f0e8d180668
+00000000-0000-4000-8000-000000000705,Nata,Un,Laticínios,1ccf5184-1699-4eb7-a045-1f0e8d180668
+00000000-0000-4000-8000-000000000706,Requeijão,Un,Laticínios,1ccf5184-1699-4eb7-a045-1f0e8d180668
+00000000-0000-4000-8000-000000000707,Ricota,Un,Laticínios,1ccf5184-1699-4eb7-a045-1f0e8d180668
+fc2421bf-35e7-40cd-87fa-81b71b785969,Água Sanitária,Un,Limpeza,8a04df8d-da0f-4806-9015-b9b0a17afc67
+00000000-0000-4000-8000-000000004706,Desengordurante,Un,Limpeza,8a04df8d-da0f-4806-9015-b9b0a17afc67
+5485ce9d-93bf-42fb-9df3-e816987a18a4,Desinfetante,Un,Limpeza,8a04df8d-da0f-4806-9015-b9b0a17afc67
+80fed7c9-c7ab-4a44-8346-f6b961316764,Detergente,Un,Limpeza,8a04df8d-da0f-4806-9015-b9b0a17afc67
+00000000-0000-4000-8000-000000004703,Limpa Forno,Un,Limpeza,8a04df8d-da0f-4806-9015-b9b0a17afc67
+00000000-0000-4000-8000-000000004707,Limpa Piso,Un,Limpeza,8a04df8d-da0f-4806-9015-b9b0a17afc67
+00000000-0000-4000-8000-000000004702,Limpa Vidros,Un,Limpeza,8a04df8d-da0f-4806-9015-b9b0a17afc67
+00000000-0000-4000-8000-000000004701,Limpador Multiuso,Un,Limpeza,8a04df8d-da0f-4806-9015-b9b0a17afc67
+00000000-0000-4000-8000-000000004704,Lustra Móveis,Un,Limpeza,8a04df8d-da0f-4806-9015-b9b0a17afc67
+00000000-0000-4000-8000-000000004708,Pastilha Sanitária,Un,Limpeza,8a04df8d-da0f-4806-9015-b9b0a17afc67
+52d4c6d3-2a1b-4286-bd2f-ae7f16bcf758,Sabão em Barra,Un,Limpeza,8a04df8d-da0f-4806-9015-b9b0a17afc67
+00000000-0000-4000-8000-000000004705,Saponáceo,Un,Limpeza,8a04df8d-da0f-4806-9015-b9b0a17afc67
+825cc530-7b15-4d80-83b4-115f5460aafe,Alvejante,Un,Limpeza de Roupas,5adb02f0-8865-450b-8ec6-0042c9217482
+00000000-0000-4000-8000-000000004804,Alvejante sem Cloro,Un,Limpeza de Roupas,5adb02f0-8865-450b-8ec6-0042c9217482
+7f0c2b15-3267-4a5d-9912-b7fe6a98e542,Amaciante,Un,Limpeza de Roupas,5adb02f0-8865-450b-8ec6-0042c9217482
+00000000-0000-4000-8000-000000004803,Amaciante Concentrado,Un,Limpeza de Roupas,5adb02f0-8865-450b-8ec6-0042c9217482
+00000000-0000-4000-8000-000000004806,Neutralizador de Odores,Un,Limpeza de Roupas,5adb02f0-8865-450b-8ec6-0042c9217482
+fda4cb69-fb71-4505-b51a-818dcbae5181,Sabão em Pó,Un,Limpeza de Roupas,5adb02f0-8865-450b-8ec6-0042c9217482
+00000000-0000-4000-8000-000000004801,Sabão Líquido,Un,Limpeza de Roupas,5adb02f0-8865-450b-8ec6-0042c9217482
+00000000-0000-4000-8000-000000004805,Sabão para Roupas Delicadas,Un,Limpeza de Roupas,5adb02f0-8865-450b-8ec6-0042c9217482
+00000000-0000-4000-8000-000000004802,Tira-Manchas,Un,Limpeza de Roupas,5adb02f0-8865-450b-8ec6-0042c9217482
+00000000-0000-4000-8000-000000001006,Creme Vegetal,Un,Manteiga e Margarina,c954cd8c-fa6f-4f05-b79e-fbd79df01ebb
+00000000-0000-4000-8000-000000001005,Ghee,Un,Manteiga e Margarina,c954cd8c-fa6f-4f05-b79e-fbd79df01ebb
+e0e01e31-4fbc-4f87-8cc5-980983f84a53,Manteiga,Un,Manteiga e Margarina,c954cd8c-fa6f-4f05-b79e-fbd79df01ebb
+00000000-0000-4000-8000-000000001001,Manteiga com Sal,Un,Manteiga e Margarina,c954cd8c-fa6f-4f05-b79e-fbd79df01ebb
+00000000-0000-4000-8000-000000001002,Manteiga sem Sal,Un,Manteiga e Margarina,c954cd8c-fa6f-4f05-b79e-fbd79df01ebb
+b56bc99b-1fab-4ec7-a8bd-980841540dc5,Margarina,Un,Manteiga e Margarina,c954cd8c-fa6f-4f05-b79e-fbd79df01ebb
+00000000-0000-4000-8000-000000001003,Margarina Light,Un,Manteiga e Margarina,c954cd8c-fa6f-4f05-b79e-fbd79df01ebb
+00000000-0000-4000-8000-000000001004,Margarina sem Sal,Un,Manteiga e Margarina,c954cd8c-fa6f-4f05-b79e-fbd79df01ebb
+7391b20b-cf2c-45da-b290-5ec448b014fc,Lasanha (massa),Un,Massas,5c5465dd-fbd2-4c42-88c8-b026aa7dcd5e
+2e4bc937-d5ed-4f50-9f31-277b48183028,Macarrão Espaguete,Un,Massas,5c5465dd-fbd2-4c42-88c8-b026aa7dcd5e
+00000000-0000-4000-8000-000000001504,Macarrão Integral,Un,Massas,5c5465dd-fbd2-4c42-88c8-b026aa7dcd5e
+00000000-0000-4000-8000-000000001502,Macarrão Ninho,Un,Massas,5c5465dd-fbd2-4c42-88c8-b026aa7dcd5e
+0d30e50d-05de-4705-b867-0b729078bf2b,Macarrão Parafuso,Un,Massas,5c5465dd-fbd2-4c42-88c8-b026aa7dcd5e
+00000000-0000-4000-8000-000000001501,Macarrão Penne,Un,Massas,5c5465dd-fbd2-4c42-88c8-b026aa7dcd5e
+00000000-0000-4000-8000-000000001503,Macarrão Talharim,Un,Massas,5c5465dd-fbd2-4c42-88c8-b026aa7dcd5e
+00000000-0000-4000-8000-000000001505,Massa para Pastel,Un,Massas,5c5465dd-fbd2-4c42-88c8-b026aa7dcd5e
+00000000-0000-4000-8000-000000001506,Massa para Pizza,Un,Massas,5c5465dd-fbd2-4c42-88c8-b026aa7dcd5e
+00000000-0000-4000-8000-000000001507,Nhoque,Un,Massas,5c5465dd-fbd2-4c42-88c8-b026aa7dcd5e
+00000000-0000-4000-8000-000000001508,Ravioli,Un,Massas,5c5465dd-fbd2-4c42-88c8-b026aa7dcd5e
+00000000-0000-4000-8000-000000002001,Barbecue,Un,Molhos e Temperos,8699278e-6b17-43da-b688-3b3562d15df7
+85548aba-f809-4a74-ad8b-b2a722842a0f,Ketchup,Un,Molhos e Temperos,8699278e-6b17-43da-b688-3b3562d15df7
+a1a60bc1-cfdd-4ac1-b18b-91b4421add2c,Maionese,Un,Molhos e Temperos,8699278e-6b17-43da-b688-3b3562d15df7
+00000000-0000-4000-8000-000000002004,Molho de Pimenta,Un,Molhos e Temperos,8699278e-6b17-43da-b688-3b3562d15df7
+cf740918-bea9-4191-b543-a629d24e1218,Molho de Tomate,Un,Molhos e Temperos,8699278e-6b17-43da-b688-3b3562d15df7
+00000000-0000-4000-8000-000000002002,Molho Inglês,Un,Molhos e Temperos,8699278e-6b17-43da-b688-3b3562d15df7
+00000000-0000-4000-8000-000000002005,Molho para Salada,Un,Molhos e Temperos,8699278e-6b17-43da-b688-3b3562d15df7
+00000000-0000-4000-8000-000000002003,Molho Shoyu,Un,Molhos e Temperos,8699278e-6b17-43da-b688-3b3562d15df7
+8f67c20d-93e5-4b3d-a8a0-0628d0dbc38c,Mostarda,Un,Molhos e Temperos,8699278e-6b17-43da-b688-3b3562d15df7
+00000000-0000-4000-8000-000000002006,Pesto,Un,Molhos e Temperos,8699278e-6b17-43da-b688-3b3562d15df7
+00000000-0000-4000-8000-000000002007,Vinagre,Un,Molhos e Temperos,8699278e-6b17-43da-b688-3b3562d15df7
+00000000-0000-4000-8000-000000002008,Vinagre Balsâmico,Un,Molhos e Temperos,8699278e-6b17-43da-b688-3b3562d15df7
+35d35385-9a1e-4a03-897e-bbda181dfa7e,Azeite de Oliva Extra Virgem,Un,Óleos e Azeites,0feb21cb-2960-4aff-9e99-0e9547cbc745
+00000000-0000-4000-8000-000000001905,Azeite Extravirgem,Un,Óleos e Azeites,0feb21cb-2960-4aff-9e99-0e9547cbc745
+00000000-0000-4000-8000-000000001906,Azeite Trufado,Un,Óleos e Azeites,0feb21cb-2960-4aff-9e99-0e9547cbc745
+00000000-0000-4000-8000-000000001901,Óleo de Canola,Un,Óleos e Azeites,0feb21cb-2960-4aff-9e99-0e9547cbc745
+00000000-0000-4000-8000-000000001904,Óleo de Coco,Un,Óleos e Azeites,0feb21cb-2960-4aff-9e99-0e9547cbc745
+00000000-0000-4000-8000-000000001907,Óleo de Gergelim,Un,Óleos e Azeites,0feb21cb-2960-4aff-9e99-0e9547cbc745
+00000000-0000-4000-8000-000000001902,Óleo de Girassol,Un,Óleos e Azeites,0feb21cb-2960-4aff-9e99-0e9547cbc745
+00000000-0000-4000-8000-000000001908,Óleo de Linhaça,Un,Óleos e Azeites,0feb21cb-2960-4aff-9e99-0e9547cbc745
+00000000-0000-4000-8000-000000001903,Óleo de Milho,Un,Óleos e Azeites,0feb21cb-2960-4aff-9e99-0e9547cbc745
+88542905-db7e-4858-91aa-66bf5dca28cf,Óleo de Soja,Un,Óleos e Azeites,0feb21cb-2960-4aff-9e99-0e9547cbc745
+00000000-0000-4000-8000-000000000304,Clara de Ovo,Un,Ovos,4e57daa4-d511-445d-af87-1574ea193a7a
+00000000-0000-4000-8000-000000000305,Gema de Ovo,Un,Ovos,4e57daa4-d511-445d-af87-1574ea193a7a
+e8fb1ba6-7cd1-45bd-bf80-3894787d567f,Ovo Branco,Un,Ovos,4e57daa4-d511-445d-af87-1574ea193a7a
+162c1891-f4e5-4890-9eec-4e35f33347d3,Ovo Caipira,Un,Ovos,4e57daa4-d511-445d-af87-1574ea193a7a
+00000000-0000-4000-8000-000000000301,Ovo de Codorna,Un,Ovos,4e57daa4-d511-445d-af87-1574ea193a7a
+00000000-0000-4000-8000-000000000306,Ovo de Pata,Un,Ovos,4e57daa4-d511-445d-af87-1574ea193a7a
+00000000-0000-4000-8000-000000000302,Ovo Orgânico,Un,Ovos,4e57daa4-d511-445d-af87-1574ea193a7a
+00000000-0000-4000-8000-000000000303,Ovo Pasteurizado,Un,Ovos,4e57daa4-d511-445d-af87-1574ea193a7a
+00000000-0000-4000-8000-000000001101,Baguete,Un,Padaria,1d55aea1-4345-49be-89d8-80a95eb2fc10
+00000000-0000-4000-8000-000000001102,Bisnaguinha,Un,Padaria,1d55aea1-4345-49be-89d8-80a95eb2fc10
+00000000-0000-4000-8000-000000001103,Croissant,Un,Padaria,1d55aea1-4345-49be-89d8-80a95eb2fc10
+00000000-0000-4000-8000-000000001107,Pão Australiano,Un,Padaria,1d55aea1-4345-49be-89d8-80a95eb2fc10
+00000000-0000-4000-8000-000000001104,Pão de Batata,Un,Padaria,1d55aea1-4345-49be-89d8-80a95eb2fc10
+651f4b46-fd2f-4a2e-b5ed-391272519931,Pão de Forma,Un,Padaria,1d55aea1-4345-49be-89d8-80a95eb2fc10
+00000000-0000-4000-8000-000000001105,Pão de Queijo,Un,Padaria,1d55aea1-4345-49be-89d8-80a95eb2fc10
+4e81bdb8-908a-4f0c-9d57-d914c591b387,Pão Francês,Un,Padaria,1d55aea1-4345-49be-89d8-80a95eb2fc10
+594f3aa9-10ab-4e39-8239-9c70b17a9087,Pão Integral,Un,Padaria,1d55aea1-4345-49be-89d8-80a95eb2fc10
+00000000-0000-4000-8000-000000001106,Pão Sírio,Un,Padaria,1d55aea1-4345-49be-89d8-80a95eb2fc10
+00000000-0000-4000-8000-000000001108,Sonho,Un,Padaria,1d55aea1-4345-49be-89d8-80a95eb2fc10
+00000000-0000-4000-8000-000000006107,Bisnaguinha Integral,Un,Padaria Industrializada,5d2a260d-1537-44fe-bacd-85098523adaa
+00000000-0000-4000-8000-000000006103,Bolo Industrializado,Un,Padaria Industrializada,5d2a260d-1537-44fe-bacd-85098523adaa
+00000000-0000-4000-8000-000000006104,Croissant Industrializado,Un,Padaria Industrializada,5d2a260d-1537-44fe-bacd-85098523adaa
+a6f6f188-fbff-441c-90f2-dfbb96cfc0e5,Grissini,Un,Padaria Industrializada,5d2a260d-1537-44fe-bacd-85098523adaa
+00000000-0000-4000-8000-000000006105,Mini Torrada,Un,Padaria Industrializada,5d2a260d-1537-44fe-bacd-85098523adaa
+ae8879d2-4fd4-4aa8-99c2-928c27c3604c,Pão de Alho Congelado,Un,Padaria Industrializada,5d2a260d-1537-44fe-bacd-85098523adaa
+00000000-0000-4000-8000-000000006102,Pão de Hambúrguer,Un,Padaria Industrializada,5d2a260d-1537-44fe-bacd-85098523adaa
+00000000-0000-4000-8000-000000006101,Pão de Hot Dog,Un,Padaria Industrializada,5d2a260d-1537-44fe-bacd-85098523adaa
+00000000-0000-4000-8000-000000006106,Pão de Mel,Un,Padaria Industrializada,5d2a260d-1537-44fe-bacd-85098523adaa
+17770549-2621-4cff-821e-0b5e5716a132,Torrada,Un,Padaria Industrializada,5d2a260d-1537-44fe-bacd-85098523adaa
+00000000-0000-4000-8000-000000006108,Wrap,Un,Padaria Industrializada,5d2a260d-1537-44fe-bacd-85098523adaa
+00000000-0000-4000-8000-000000004601,Apontador,Un,Papelaria,ffa261aa-fce2-4388-95c3-d116a1311611
+00000000-0000-4000-8000-000000004602,Borracha,Un,Papelaria,ffa261aa-fce2-4388-95c3-d116a1311611
+14cb8154-16a0-4e09-86bd-48282ab8716d,Caderno,Un,Papelaria,ffa261aa-fce2-4388-95c3-d116a1311611
+3347633a-ae23-4988-8d2c-cf21aecca0a9,Caneta,Un,Papelaria,ffa261aa-fce2-4388-95c3-d116a1311611
+00000000-0000-4000-8000-000000004607,Cola Branca,Un,Papelaria,ffa261aa-fce2-4388-95c3-d116a1311611
+00000000-0000-4000-8000-000000004608,Estojo,Un,Papelaria,ffa261aa-fce2-4388-95c3-d116a1311611
+00000000-0000-4000-8000-000000004603,Lápis,Un,Papelaria,ffa261aa-fce2-4388-95c3-d116a1311611
+00000000-0000-4000-8000-000000004604,Marcador de Texto,Un,Papelaria,ffa261aa-fce2-4388-95c3-d116a1311611
+868243d4-1afc-40ac-a5ab-e20f19c364fd,Papel Sulfite,Un,Papelaria,ffa261aa-fce2-4388-95c3-d116a1311611
+00000000-0000-4000-8000-000000004605,Régua,Un,Papelaria,ffa261aa-fce2-4388-95c3-d116a1311611
+00000000-0000-4000-8000-000000004606,Tesoura,Un,Papelaria,ffa261aa-fce2-4388-95c3-d116a1311611
+00000000-0000-4000-8000-000000000501,Bacalhau,Un,Peixaria,f4e0184d-31a2-41e0-8797-9d4cd13a7ba4
+00000000-0000-4000-8000-000000000502,Cação,Un,Peixaria,f4e0184d-31a2-41e0-8797-9d4cd13a7ba4
+1b2eccd5-6e29-4d22-8588-687d4a633a65,Camarão,Un,Peixaria,f4e0184d-31a2-41e0-8797-9d4cd13a7ba4
+4c158c16-c01f-4a62-a926-3d04c1cae198,Filé de Tilápia,Un,Peixaria,f4e0184d-31a2-41e0-8797-9d4cd13a7ba4
+00000000-0000-4000-8000-000000000503,Lula,Un,Peixaria,f4e0184d-31a2-41e0-8797-9d4cd13a7ba4
+00000000-0000-4000-8000-000000000504,Merluza,Un,Peixaria,f4e0184d-31a2-41e0-8797-9d4cd13a7ba4
+00000000-0000-4000-8000-000000000505,Mexilhão,Un,Peixaria,f4e0184d-31a2-41e0-8797-9d4cd13a7ba4
+00000000-0000-4000-8000-000000000506,Pescada,Un,Peixaria,f4e0184d-31a2-41e0-8797-9d4cd13a7ba4
+00000000-0000-4000-8000-000000000507,Polvo,Un,Peixaria,f4e0184d-31a2-41e0-8797-9d4cd13a7ba4
+6de5560b-94af-4e37-b538-a4941b9ad0ac,Salmão,Un,Peixaria,f4e0184d-31a2-41e0-8797-9d4cd13a7ba4
+00000000-0000-4000-8000-000000000508,Sardinha Fresca,Un,Peixaria,f4e0184d-31a2-41e0-8797-9d4cd13a7ba4
+00000000-0000-4000-8000-000000005108,Areia para Gatos,Un,Pet Shop,69a97021-7717-4785-8c11-b5fb78aedfee
+6ddbbc17-3a0f-4149-bc15-cb93bdc31cfc,Areia Sanitária,Un,Pet Shop,69a97021-7717-4785-8c11-b5fb78aedfee
+00000000-0000-4000-8000-000000005105,Brinquedo para Pet,Un,Pet Shop,69a97021-7717-4785-8c11-b5fb78aedfee
+00000000-0000-4000-8000-000000005106,Coleira,Un,Pet Shop,69a97021-7717-4785-8c11-b5fb78aedfee
+00000000-0000-4000-8000-000000005101,Petisco para Cães,Un,Pet Shop,69a97021-7717-4785-8c11-b5fb78aedfee
+00000000-0000-4000-8000-000000005102,Petisco para Gatos,Un,Pet Shop,69a97021-7717-4785-8c11-b5fb78aedfee
+d1f0d0bf-0785-4e9b-b4cf-97bb5b287c39,Ração para Cães,Un,Pet Shop,69a97021-7717-4785-8c11-b5fb78aedfee
+73c24440-44f4-47f9-bd68-24f29b5776d6,Ração para Gatos,Un,Pet Shop,69a97021-7717-4785-8c11-b5fb78aedfee
+00000000-0000-4000-8000-000000005103,Shampoo Pet,Un,Pet Shop,69a97021-7717-4785-8c11-b5fb78aedfee
+00000000-0000-4000-8000-000000005104,Tapete Higiênico,Un,Pet Shop,69a97021-7717-4785-8c11-b5fb78aedfee
+00000000-0000-4000-8000-000000005107,Vermífugo,Un,Pet Shop,69a97021-7717-4785-8c11-b5fb78aedfee
+00000000-0000-4000-8000-000000000801,Queijo Brie,Un,Queijos,15ebdab6-07f5-46d2-b8d9-8ace1da1147e
+00000000-0000-4000-8000-000000000802,Queijo Coalho,Un,Queijos,15ebdab6-07f5-46d2-b8d9-8ace1da1147e
+00000000-0000-4000-8000-000000000803,Queijo Cottage,Un,Queijos,15ebdab6-07f5-46d2-b8d9-8ace1da1147e
+00000000-0000-4000-8000-000000000808,Queijo Cottage Light,Un,Queijos,15ebdab6-07f5-46d2-b8d9-8ace1da1147e
+00000000-0000-4000-8000-000000000804,Queijo Gorgonzola,Un,Queijos,15ebdab6-07f5-46d2-b8d9-8ace1da1147e
+00000000-0000-4000-8000-000000000805,Queijo Minas,Un,Queijos,15ebdab6-07f5-46d2-b8d9-8ace1da1147e
+52936fb1-9761-4521-9825-e16f5d78ebb2,Queijo Mussarela,Un,Queijos,15ebdab6-07f5-46d2-b8d9-8ace1da1147e
+67414fba-c55a-443a-bbe1-faac3fc08062,Queijo Parmesão,Un,Queijos,15ebdab6-07f5-46d2-b8d9-8ace1da1147e
+d090c4a4-c4db-4d44-9d99-2df3abfbfa58,Queijo Prato,Un,Queijos,15ebdab6-07f5-46d2-b8d9-8ace1da1147e
+00000000-0000-4000-8000-000000000806,Queijo Provolone,Un,Queijos,15ebdab6-07f5-46d2-b8d9-8ace1da1147e
+00000000-0000-4000-8000-000000000807,Queijo Reino,Un,Queijos,15ebdab6-07f5-46d2-b8d9-8ace1da1147e
+2231daf1-9e73-4076-920a-e75db01f1c7b,Refrigerante Cola,Un,Refrigerantes,f8d353e3-af42-4eb4-9ab0-60963df2e855
+00000000-0000-4000-8000-000000003503,Refrigerante Cola Zero,Un,Refrigerantes,f8d353e3-af42-4eb4-9ab0-60963df2e855
+00000000-0000-4000-8000-000000003506,Refrigerante Ginger Ale,Un,Refrigerantes,f8d353e3-af42-4eb4-9ab0-60963df2e855
+cf9f29e8-6480-4e4b-90a7-834f6b518dd6,Refrigerante Guaraná,Un,Refrigerantes,f8d353e3-af42-4eb4-9ab0-60963df2e855
+00000000-0000-4000-8000-000000003504,Refrigerante Guaraná Zero,Un,Refrigerantes,f8d353e3-af42-4eb4-9ab0-60963df2e855
+00000000-0000-4000-8000-000000003501,Refrigerante Laranja,Un,Refrigerantes,f8d353e3-af42-4eb4-9ab0-60963df2e855
+ca043c48-8e24-4f78-91bc-1eaa3fea18fa,Refrigerante Limão,Un,Refrigerantes,f8d353e3-af42-4eb4-9ab0-60963df2e855
+00000000-0000-4000-8000-000000003505,Refrigerante Tônica,Un,Refrigerantes,f8d353e3-af42-4eb4-9ab0-60963df2e855
+00000000-0000-4000-8000-000000003502,Refrigerante Uva,Un,Refrigerantes,f8d353e3-af42-4eb4-9ab0-60963df2e855
+00000000-0000-4000-8000-000000002901,Amendoim,Un,Snacks e Salgadinhos,54980d26-f802-40ec-a25f-eac767502f4c
+00000000-0000-4000-8000-000000002902,Baconzitos,Un,Snacks e Salgadinhos,54980d26-f802-40ec-a25f-eac767502f4c
+b7349347-c741-4fe1-ad1c-4b19b2f366d5,Batata Frita (pacote),Un,Snacks e Salgadinhos,54980d26-f802-40ec-a25f-eac767502f4c
+00000000-0000-4000-8000-000000002908,Biscoito Salgado,Un,Snacks e Salgadinhos,54980d26-f802-40ec-a25f-eac767502f4c
+00000000-0000-4000-8000-000000002907,Mix de Nuts,Un,Snacks e Salgadinhos,54980d26-f802-40ec-a25f-eac767502f4c
+00000000-0000-4000-8000-000000002903,Nachos,Un,Snacks e Salgadinhos,54980d26-f802-40ec-a25f-eac767502f4c
+e6e7713d-a46f-483e-967c-c7d9017d6a2b,Pipoca de Micro-ondas,Un,Snacks e Salgadinhos,54980d26-f802-40ec-a25f-eac767502f4c
+00000000-0000-4000-8000-000000002904,Pipoca Pronta,Un,Snacks e Salgadinhos,54980d26-f802-40ec-a25f-eac767502f4c
+11d2428e-6b6a-4d8f-9bee-a2ebbabaf4dc,Salgadinho de Milho,Un,Snacks e Salgadinhos,54980d26-f802-40ec-a25f-eac767502f4c
+00000000-0000-4000-8000-000000002905,Salgadinho de Queijo,Un,Snacks e Salgadinhos,54980d26-f802-40ec-a25f-eac767502f4c
+00000000-0000-4000-8000-000000002906,Torrone Salgado,Un,Snacks e Salgadinhos,54980d26-f802-40ec-a25f-eac767502f4c
+00000000-0000-4000-8000-000000002201,Caldo de Carne,Un,Sopas e Cremes,31f00cd5-6423-4447-a8ba-6f0bffa556f3
+00000000-0000-4000-8000-000000002202,Caldo de Galinha,Un,Sopas e Cremes,31f00cd5-6423-4447-a8ba-6f0bffa556f3
+51ba2540-ccaf-4bcf-b1d7-2d7ae34bcda7,Creme de Cebola (pó),Un,Sopas e Cremes,31f00cd5-6423-4447-a8ba-6f0bffa556f3
+00000000-0000-4000-8000-000000002203,Creme de Milho,Un,Sopas e Cremes,31f00cd5-6423-4447-a8ba-6f0bffa556f3
+00000000-0000-4000-8000-000000002204,Creme de Queijo,Un,Sopas e Cremes,31f00cd5-6423-4447-a8ba-6f0bffa556f3
+00000000-0000-4000-8000-000000002205,Sopa de Ervilha,Un,Sopas e Cremes,31f00cd5-6423-4447-a8ba-6f0bffa556f3
+00000000-0000-4000-8000-000000002206,Sopa de Galinha,Un,Sopas e Cremes,31f00cd5-6423-4447-a8ba-6f0bffa556f3
+8a0a1761-0cd4-4cec-807e-8c709916285f,Sopa de Legumes (pronta),Un,Sopas e Cremes,31f00cd5-6423-4447-a8ba-6f0bffa556f3
+00000000-0000-4000-8000-000000002207,Sopa de Tomate,Un,Sopas e Cremes,31f00cd5-6423-4447-a8ba-6f0bffa556f3
+00000000-0000-4000-8000-000000002208,Sopa Instantânea,Un,Sopas e Cremes,31f00cd5-6423-4447-a8ba-6f0bffa556f3
+e42e5d6b-957d-4cfd-96e7-4fd91a6b8744,Picolé,Un,Sorvetes,c9c3e4f4-800d-49b4-8e53-740ff911b875
+00000000-0000-4000-8000-000000001406,Picolé de Chocolate,Un,Sorvetes,c9c3e4f4-800d-49b4-8e53-740ff911b875
+00000000-0000-4000-8000-000000001405,Picolé de Fruta,Un,Sorvetes,c9c3e4f4-800d-49b4-8e53-740ff911b875
+00000000-0000-4000-8000-000000001404,Sorbet de Limão,Un,Sorvetes,c9c3e4f4-800d-49b4-8e53-740ff911b875
+3e2bb63e-7395-4107-b0d6-60c6f16a3e7f,Sorvete de Chocolate,Un,Sorvetes,c9c3e4f4-800d-49b4-8e53-740ff911b875
+8602b75a-c2fa-429b-b006-723c08eb3170,Sorvete de Creme,Un,Sorvetes,c9c3e4f4-800d-49b4-8e53-740ff911b875
+00000000-0000-4000-8000-000000001402,Sorvete de Flocos,Un,Sorvetes,c9c3e4f4-800d-49b4-8e53-740ff911b875
+00000000-0000-4000-8000-000000001401,Sorvete de Morango,Un,Sorvetes,c9c3e4f4-800d-49b4-8e53-740ff911b875
+00000000-0000-4000-8000-000000001403,Sorvete Napolitano,Un,Sorvetes,c9c3e4f4-800d-49b4-8e53-740ff911b875
+00000000-0000-4000-8000-000000003408,Água de Coco Integral,Un,Sucos,04cc94b9-3916-416f-ab0e-240690e167f1
+00000000-0000-4000-8000-000000003405,Suco de Abacaxi,Un,Sucos,04cc94b9-3916-416f-ab0e-240690e167f1
+9b6ffb4a-d643-465d-8c53-03039e2cbe00,Suco de Laranja,Un,Sucos,04cc94b9-3916-416f-ab0e-240690e167f1
+00000000-0000-4000-8000-000000003401,Suco de Maçã,Un,Sucos,04cc94b9-3916-416f-ab0e-240690e167f1
+00000000-0000-4000-8000-000000003402,Suco de Manga,Un,Sucos,04cc94b9-3916-416f-ab0e-240690e167f1
+00000000-0000-4000-8000-000000003403,Suco de Maracujá,Un,Sucos,04cc94b9-3916-416f-ab0e-240690e167f1
+00000000-0000-4000-8000-000000003404,Suco de Pêssego,Un,Sucos,04cc94b9-3916-416f-ab0e-240690e167f1
+b451c943-f0be-46a0-965e-ca5f19abb794,Suco de Uva,Un,Sucos,04cc94b9-3916-416f-ab0e-240690e167f1
+00000000-0000-4000-8000-000000003407,Suco Detox,Un,Sucos,04cc94b9-3916-416f-ab0e-240690e167f1
+0d7e3457-8596-469c-bf0d-61b29e229f8b,Suco em Pó,Un,Sucos,04cc94b9-3916-416f-ab0e-240690e167f1
+00000000-0000-4000-8000-000000003406,Suco Integral,Un,Sucos,04cc94b9-3916-416f-ab0e-240690e167f1
+00000000-0000-4000-8000-000000006202,Açafrão,Un,Temperos e Especiarias,724b01b4-5bd1-4ae4-9823-90d6ecaafcaa
+00000000-0000-4000-8000-000000006201,Alecrim,Un,Temperos e Especiarias,724b01b4-5bd1-4ae4-9823-90d6ecaafcaa
+00000000-0000-4000-8000-000000006203,Canela,Un,Temperos e Especiarias,724b01b4-5bd1-4ae4-9823-90d6ecaafcaa
+763f91a4-1dbf-426d-9c15-43022d76c49d,Colorau,Un,Temperos e Especiarias,724b01b4-5bd1-4ae4-9823-90d6ecaafcaa
+00000000-0000-4000-8000-000000006204,Cominho,Un,Temperos e Especiarias,724b01b4-5bd1-4ae4-9823-90d6ecaafcaa
+00000000-0000-4000-8000-000000006205,Cravo-da-Índia,Un,Temperos e Especiarias,724b01b4-5bd1-4ae4-9823-90d6ecaafcaa
+00000000-0000-4000-8000-000000006206,Louro,Un,Temperos e Especiarias,724b01b4-5bd1-4ae4-9823-90d6ecaafcaa
+00000000-0000-4000-8000-000000006207,Noz-moscada,Un,Temperos e Especiarias,724b01b4-5bd1-4ae4-9823-90d6ecaafcaa
+a63bb09a-ca4b-4ddc-bafb-04efe3e884b1,Orégano,Un,Temperos e Especiarias,724b01b4-5bd1-4ae4-9823-90d6ecaafcaa
+00000000-0000-4000-8000-000000006208,Páprica,Un,Temperos e Especiarias,724b01b4-5bd1-4ae4-9823-90d6ecaafcaa
+5a34d78f-c9a5-44fe-b99a-75cf05ff13e6,Pimenta do Reino,Un,Temperos e Especiarias,724b01b4-5bd1-4ae4-9823-90d6ecaafcaa
+227ff2e2-6dd1-447d-96a7-b9a151699c26,Sal Refinado,Un,Temperos e Especiarias,724b01b4-5bd1-4ae4-9823-90d6ecaafcaa
+00000000-0000-4000-8000-000000005801,Assadeira,Un,Utensílios de Cozinha,d3a3a92b-647a-4fc7-b647-b59edce1f5f6
+00000000-0000-4000-8000-000000005802,Colher de Pau,Un,Utensílios de Cozinha,d3a3a92b-647a-4fc7-b647-b59edce1f5f6
+00000000-0000-4000-8000-000000005803,Escorredor,Un,Utensílios de Cozinha,d3a3a92b-647a-4fc7-b647-b59edce1f5f6
+00000000-0000-4000-8000-000000005804,Espátula,Un,Utensílios de Cozinha,d3a3a92b-647a-4fc7-b647-b59edce1f5f6
+18f45454-d28a-44b6-b73c-d66cc087a7c8,Faca de Cozinha,Un,Utensílios de Cozinha,d3a3a92b-647a-4fc7-b647-b59edce1f5f6
+00000000-0000-4000-8000-000000005805,Forma de Bolo,Un,Utensílios de Cozinha,d3a3a92b-647a-4fc7-b647-b59edce1f5f6
+e70bd022-e9e4-4db1-89fd-b013ff875b8c,Frigideira,Un,Utensílios de Cozinha,d3a3a92b-647a-4fc7-b647-b59edce1f5f6
+c763ce84-841d-4fd8-987d-823a09de3b22,Panela,Un,Utensílios de Cozinha,d3a3a92b-647a-4fc7-b647-b59edce1f5f6
+00000000-0000-4000-8000-000000005808,Peneira,Un,Utensílios de Cozinha,d3a3a92b-647a-4fc7-b647-b59edce1f5f6
+00000000-0000-4000-8000-000000005806,Ralador,Un,Utensílios de Cozinha,d3a3a92b-647a-4fc7-b647-b59edce1f5f6
+00000000-0000-4000-8000-000000005807,Tábua de Corte,Un,Utensílios de Cozinha,d3a3a92b-647a-4fc7-b647-b59edce1f5f6
+00000000-0000-4000-8000-000000004902,Balde,Un,Utensílios de Limpeza,69880bc2-bff4-4487-bde4-a632903f57a5
+00000000-0000-4000-8000-000000004904,Esponja,Un,Utensílios de Limpeza,69880bc2-bff4-4487-bde4-a632903f57a5
+d122b55e-c998-4334-a598-748734cde19f,Esponja de Aço,Un,Utensílios de Limpeza,69880bc2-bff4-4487-bde4-a632903f57a5
+00000000-0000-4000-8000-000000004905,Flanela,Un,Utensílios de Limpeza,69880bc2-bff4-4487-bde4-a632903f57a5
+00000000-0000-4000-8000-000000004906,Luva de Borracha,Un,Utensílios de Limpeza,69880bc2-bff4-4487-bde4-a632903f57a5
+00000000-0000-4000-8000-000000004907,Mop,Un,Utensílios de Limpeza,69880bc2-bff4-4487-bde4-a632903f57a5
+00000000-0000-4000-8000-000000004903,Pá de Lixo,Un,Utensílios de Limpeza,69880bc2-bff4-4487-bde4-a632903f57a5
+5e4d763a-3c40-47b6-b138-87a4ec1430f6,Pano de Chão,Un,Utensílios de Limpeza,69880bc2-bff4-4487-bde4-a632903f57a5
+00000000-0000-4000-8000-000000004908,Pano de Microfibra,Un,Utensílios de Limpeza,69880bc2-bff4-4487-bde4-a632903f57a5
+00000000-0000-4000-8000-000000004901,Rodo,Un,Utensílios de Limpeza,69880bc2-bff4-4487-bde4-a632903f57a5
+9d8b4463-3c23-44c2-9242-c2772a27b95b,Vassoura,Un,Utensílios de Limpeza,69880bc2-bff4-4487-bde4-a632903f57a5
+00000000-0000-4000-8000-000000005701,Cabide,Un,Utilidades Domésticas,519f2cc2-b6f0-4c16-89b6-0cd51b7e19d0
+00000000-0000-4000-8000-000000005705,Extensão Elétrica,Un,Utilidades Domésticas,519f2cc2-b6f0-4c16-89b6-0cd51b7e19d0
+00000000-0000-4000-8000-000000005706,Filtro de Café,Un,Utilidades Domésticas,519f2cc2-b6f0-4c16-89b6-0cd51b7e19d0
+2ab134ed-336a-4464-9684-2aede605a79d,Fósforo,Un,Utilidades Domésticas,519f2cc2-b6f0-4c16-89b6-0cd51b7e19d0
+00000000-0000-4000-8000-000000005702,Isqueiro,Un,Utilidades Domésticas,519f2cc2-b6f0-4c16-89b6-0cd51b7e19d0
+00000000-0000-4000-8000-000000005703,Lâmpada,Un,Utilidades Domésticas,519f2cc2-b6f0-4c16-89b6-0cd51b7e19d0
+ccb951e6-25c7-4147-bd9d-940f3a9376de,Pilha,Un,Utilidades Domésticas,519f2cc2-b6f0-4c16-89b6-0cd51b7e19d0
+00000000-0000-4000-8000-000000005704,Pilha Alcalina,Un,Utilidades Domésticas,519f2cc2-b6f0-4c16-89b6-0cd51b7e19d0
+00000000-0000-4000-8000-000000005708,Prendedor de Roupa,Un,Utilidades Domésticas,519f2cc2-b6f0-4c16-89b6-0cd51b7e19d0
+00000000-0000-4000-8000-000000005707,Varal,Un,Utilidades Domésticas,519f2cc2-b6f0-4c16-89b6-0cd51b7e19d0
+af8a3db2-6674-4746-81f6-66f2d4a5b4f9,Vela,Un,Utilidades Domésticas,519f2cc2-b6f0-4c16-89b6-0cd51b7e19d0
+00000000-0000-4000-8000-000000006802,Bermuda,Un,Vestuário,2fca2fec-b8d6-4ee3-b1cb-076cb2d4b8eb
+00000000-0000-4000-8000-000000006808,Boné,Un,Vestuário,2fca2fec-b8d6-4ee3-b1cb-076cb2d4b8eb
+00000000-0000-4000-8000-000000006801,Calça Jeans,Un,Vestuário,2fca2fec-b8d6-4ee3-b1cb-076cb2d4b8eb
+00000000-0000-4000-8000-000000006804,Calcinha,Un,Vestuário,2fca2fec-b8d6-4ee3-b1cb-076cb2d4b8eb
+9c455a2b-aa8b-4d3a-a734-a907c42d0d8c,Camiseta Básica,Un,Vestuário,2fca2fec-b8d6-4ee3-b1cb-076cb2d4b8eb
+00000000-0000-4000-8000-000000006803,Cueca,Un,Vestuário,2fca2fec-b8d6-4ee3-b1cb-076cb2d4b8eb
+e4100f3d-baf8-4134-a248-f7946259eac3,Meia,Un,Vestuário,2fca2fec-b8d6-4ee3-b1cb-076cb2d4b8eb
+00000000-0000-4000-8000-000000006805,Moletom,Un,Vestuário,2fca2fec-b8d6-4ee3-b1cb-076cb2d4b8eb
+00000000-0000-4000-8000-000000006806,Pijama,Un,Vestuário,2fca2fec-b8d6-4ee3-b1cb-076cb2d4b8eb
+00000000-0000-4000-8000-000000006807,Sandália,Un,Vestuário,2fca2fec-b8d6-4ee3-b1cb-076cb2d4b8eb
+9677c55e-f3d0-43f7-a9a8-74ebe6144389,Vinho Branco Suave,Un,Vinhos,1975bd87-4afc-4331-86ee-49ee7f1409ef
+00000000-0000-4000-8000-000000003904,Vinho Cabernet,Un,Vinhos,1975bd87-4afc-4331-86ee-49ee7f1409ef
+00000000-0000-4000-8000-000000003906,Vinho Chardonnay,Un,Vinhos,1975bd87-4afc-4331-86ee-49ee7f1409ef
+00000000-0000-4000-8000-000000003902,Vinho do Porto,Un,Vinhos,1975bd87-4afc-4331-86ee-49ee7f1409ef
+00000000-0000-4000-8000-000000003907,Vinho Espumante,Un,Vinhos,1975bd87-4afc-4331-86ee-49ee7f1409ef
+00000000-0000-4000-8000-000000003908,Vinho Frisante,Un,Vinhos,1975bd87-4afc-4331-86ee-49ee7f1409ef
+00000000-0000-4000-8000-000000003903,Vinho Malbec,Un,Vinhos,1975bd87-4afc-4331-86ee-49ee7f1409ef
+00000000-0000-4000-8000-000000003905,Vinho Merlot,Un,Vinhos,1975bd87-4afc-4331-86ee-49ee7f1409ef
+00000000-0000-4000-8000-000000003901,Vinho Rosé,Un,Vinhos,1975bd87-4afc-4331-86ee-49ee7f1409ef
+caaae433-c1e1-450b-a065-fbd1bc0f6f80,Vinho Tinto Seco,Un,Vinhos,1975bd87-4afc-4331-86ee-49ee7f1409ef
+00000000-0000-4000-8000-000000006407,BCAA,Un,Vitaminas e Suplementos,9ebd452d-e87c-4a44-a420-3544f97dd3b5
+00000000-0000-4000-8000-000000006405,Colágeno,Un,Vitaminas e Suplementos,9ebd452d-e87c-4a44-a420-3544f97dd3b5
+00000000-0000-4000-8000-000000006401,Creatina,Un,Vitaminas e Suplementos,9ebd452d-e87c-4a44-a420-3544f97dd3b5
+00000000-0000-4000-8000-000000006408,Magnésio,Un,Vitaminas e Suplementos,9ebd452d-e87c-4a44-a420-3544f97dd3b5
+37adaa5d-6d20-47f0-af07-8cdbc2df5941,Multivitamínico,Un,Vitaminas e Suplementos,9ebd452d-e87c-4a44-a420-3544f97dd3b5
+00000000-0000-4000-8000-000000006402,Ômega 3,Un,Vitaminas e Suplementos,9ebd452d-e87c-4a44-a420-3544f97dd3b5
+00000000-0000-4000-8000-000000006406,Pré-treino,Un,Vitaminas e Suplementos,9ebd452d-e87c-4a44-a420-3544f97dd3b5
+00000000-0000-4000-8000-000000006404,Vitamina B12,Un,Vitaminas e Suplementos,9ebd452d-e87c-4a44-a420-3544f97dd3b5
+a4de8237-b9a5-4f04-9fef-2c7840cfc39a,Vitamina C,Un,Vitaminas e Suplementos,9ebd452d-e87c-4a44-a420-3544f97dd3b5
+00000000-0000-4000-8000-000000006403,Vitamina D,Un,Vitaminas e Suplementos,9ebd452d-e87c-4a44-a420-3544f97dd3b5
+2c568805-574a-435b-ad94-5627b7973738,Whey Protein,Un,Vitaminas e Suplementos,9ebd452d-e87c-4a44-a420-3544f97dd3b5

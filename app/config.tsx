@@ -1,7 +1,1 @@
-import Config from "../src/screens/config/index";
-const ConfigScreen = () => {
-  return <Config />;
-};
-
-
-export default ConfigScreen;
+export { default } from "src/features/settings/pages/SettingsPage";

@@ -1,9 +1,9 @@
-import React, { createContext, ReactNode, useContext, useMemo } from "react";
-import ListRepository from "../storage/Implementation/listRepository";
-import ProductRepository from "../storage/Implementation/productRepository";
-import TagRepository from "../storage/Implementation/tagRepository";
-import AmountRepository from "../storage/Implementation/amountRepository";
-import ConfigRepository from "../storage/Implementation/configRepository";
+import React, { createContext, type ReactNode, useContext, useMemo } from "react";
+import { listRepository as ListRepository } from "src/features/lists/store";
+import { productRepository as ProductRepository } from "src/features/products/store";
+import { tagRepository as TagRepository } from "src/features/categories/store";
+import { amountRepository as AmountRepository } from "src/features/list-items/store";
+import { configRepository as ConfigRepository } from "src/features/settings/store";
 
 interface StoreContextProps {
   children: ReactNode;
@@ -13,7 +13,8 @@ const StoreContext = createContext({
   ListRepository,
   ProductRepository,
   TagRepository,
-  AmountRepository, ConfigRepository
+  AmountRepository,
+  ConfigRepository,
 });
 
 export const StoreProvider = ({ children }: StoreContextProps) => {
@@ -23,7 +24,7 @@ export const StoreProvider = ({ children }: StoreContextProps) => {
       ProductRepository,
       TagRepository,
       AmountRepository,
-      ConfigRepository
+      ConfigRepository,
     }),
     []
   );
